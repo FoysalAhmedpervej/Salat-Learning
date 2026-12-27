@@ -190,9 +190,9 @@ class DatabaseMigrationTest {
         v1Db.close()
         helper.close()
 
-        // 2. Open with Room v2 + MIGRATION_1_2 (validates full schema + indices)
+        // 2. Open with Room v3 + MIGRATION_1_2 + MIGRATION_2_3 (validates full schema + indices)
         val roomDb = Room.databaseBuilder(context, SalatDatabase::class.java, dbName)
-            .addMigrations(SalatDatabase.MIGRATION_1_2)
+            .addMigrations(SalatDatabase.MIGRATION_1_2, SalatDatabase.MIGRATION_2_3)
             .allowMainThreadQueries()
             .build()
 
@@ -224,7 +224,7 @@ class DatabaseMigrationTest {
             assertEquals(1.2f, settings?.arabicFontScale ?: 0f, 0.001f)
             assertEquals(false, settings?.audioEnabled)
 
-            // 4. Assert all new v2 grammar tables accept inserts & queries cleanly
+            // 4. Assert all v2 grammar tables accept inserts & queries cleanly
             roomDb.grammarDao().upsertLessons(
                 listOf(
                     GrammarLessonEntity(
@@ -271,6 +271,54 @@ class DatabaseMigrationTest {
             )
             val allBookmarks = roomDb.bookmarkDao().observeAllBookmarks().first()
             assertEquals(2, allBookmarks.size)
+
+            // 5. Assert all v3 Book tables accept inserts & queries cleanly
+            roomDb.bookDao().saveReadingState(
+                com.example.data.local.BookReadingStateEntity(
+                    id = 1,
+                    lastAnchorId = "topic:surah_fatiha:verses:0",
+                    readingMode = "SCROLL",
+                    hideMeanings = true,
+                    fontScale = 1.25f,
+                    arabicScale = 1.3f,
+                    lineSpacing = 1.7f,
+                    updatedAtMs = 1700000003000L,
+                )
+            )
+            val savedBookState = roomDb.bookDao().getReadingState()
+            assertNotNull(savedBookState)
+            assertEquals("topic:surah_fatiha:verses:0", savedBookState?.lastAnchorId)
+            assertEquals("SCROLL", savedBookState?.readingMode)
+            assertTrue(savedBookState?.hideMeanings == true)
+            assertEquals(1.25f, savedBookState?.fontScale ?: 0f, 0.001f)
+
+            roomDb.bookDao().addBookmark(
+                com.example.data.local.BookBookmarkEntity(
+                    anchorId = "topic:surah_fatiha:story",
+                    chapterId = "topic_surah_fatiha",
+                    labelBn = "সূরা আল-ফাতিহা — ঘটনা ও শিক্ষা",
+                    createdAtMs = 1700000003100L,
+                )
+            )
+            val bookBms = roomDb.bookDao().observeBookmarks().first()
+            assertEquals(1, bookBms.size)
+            assertEquals("topic:surah_fatiha:story", bookBms.first().anchorId)
+
+            val annId = roomDb.bookDao().upsertAnnotation(
+                com.example.data.local.BookAnnotationEntity(
+                    anchorId = "topic:surah_fatiha:verses:0",
+                    chapterId = "topic_surah_fatiha",
+                    highlightColorKey = "GOLD",
+                    excerptBn = "সূরা আল-ফাতিহা — পূর্ণ আরবি ও অর্থ",
+                    noteText = "আয়াতগুলো মুখস্থ করতে হবে",
+                    updatedAtMs = 1700000003200L,
+                )
+            )
+            assertTrue(annId > 0L)
+            val anns = roomDb.bookDao().observeAnnotations().first()
+            assertEquals(1, anns.size)
+            assertEquals("GOLD", anns.first().highlightColorKey)
+            assertEquals("আয়াতগুলো মুখস্থ করতে হবে", anns.first().noteText)
         } finally {
             roomDb.close()
             context.deleteDatabase(dbName)

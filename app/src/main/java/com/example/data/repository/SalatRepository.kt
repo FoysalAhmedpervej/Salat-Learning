@@ -2,6 +2,10 @@ package com.example.data.repository
 
 import com.example.data.local.AppSettingsEntity
 import com.example.data.local.AttemptLogEntity
+import com.example.data.local.BookAnnotationEntity
+import com.example.data.local.BookBookmarkEntity
+import com.example.data.local.BookDao
+import com.example.data.local.BookReadingStateEntity
 import com.example.data.local.BookmarkDao
 import com.example.data.local.BookmarkEntity
 import com.example.data.local.ContentAssetLoader
@@ -38,6 +42,7 @@ class SalatRepository(
     private val bookmarkDao: BookmarkDao,
     private val settingsDao: SettingsDao,
     private val grammarDao: GrammarDao,
+    private val bookDao: BookDao,
     private val assetLoader: ContentAssetLoader,
 ) {
     val allTopics: Flow<List<TopicEntity>> = topicDao.observeAllTopics()
@@ -48,6 +53,10 @@ class SalatRepository(
     val allGrammarLessons: Flow<List<GrammarLessonEntity>> = grammarDao.observeAllLessons()
     val allGrammarProgress: Flow<List<GrammarProgressEntity>> = grammarDao.observeAllGrammarProgress()
     val allWordGrammarLinks: Flow<List<WordGrammarLinkEntity>> = grammarDao.observeAllLinks()
+    val bookReadingState: Flow<BookReadingStateEntity> = bookDao.observeReadingState()
+        .map { it ?: BookReadingStateEntity() }
+    val bookBookmarks: Flow<List<BookBookmarkEntity>> = bookDao.observeBookmarks()
+    val bookAnnotations: Flow<List<BookAnnotationEntity>> = bookDao.observeAnnotations()
     val settings: Flow<AppSettingsEntity> = settingsDao.observeSettings()
         .map { it ?: AppSettingsEntity() }
 
@@ -171,6 +180,77 @@ class SalatRepository(
 
     suspend fun loadTopicDetail(topic: TopicEntity): TopicDetailJson = withContext(Dispatchers.IO) {
         assetLoader.loadTopicDetail(topic.assetFile)
+    }
+
+    suspend fun loadAllTopicDetails(topics: List<TopicEntity>): Map<String, TopicDetailJson> =
+        withContext(Dispatchers.IO) {
+            topics.associate { it.id to assetLoader.loadTopicDetail(it.assetFile) }
+        }
+
+    suspend fun loadAllGrammarDetails(): Map<String, GrammarLessonJson> =
+        withContext(Dispatchers.IO) {
+            assetLoader.loadGrammarBundle().lessons.associateBy { it.id }
+        }
+
+    suspend fun saveBookReadingState(state: BookReadingStateEntity) = withContext(Dispatchers.IO) {
+        bookDao.saveReadingState(
+            state.copy(
+                id = 1,
+                fontScale = state.fontScale.coerceIn(0.85f, 1.45f),
+                arabicScale = state.arabicScale.coerceIn(0.85f, 1.50f),
+                lineSpacing = state.lineSpacing.coerceIn(1.25f, 1.95f),
+                updatedAtMs = System.currentTimeMillis(),
+            )
+        )
+    }
+
+    suspend fun toggleBookBookmark(
+        anchorId: String,
+        chapterId: String,
+        labelBn: String,
+        currentlyBookmarked: Boolean,
+    ) = withContext(Dispatchers.IO) {
+        if (currentlyBookmarked) {
+            bookDao.removeBookmark(anchorId)
+        } else {
+            bookDao.addBookmark(
+                BookBookmarkEntity(
+                    anchorId = anchorId,
+                    chapterId = chapterId,
+                    labelBn = labelBn,
+                    createdAtMs = System.currentTimeMillis(),
+                )
+            )
+        }
+    }
+
+    suspend fun saveBookAnnotation(
+        existingId: Long,
+        anchorId: String,
+        chapterId: String,
+        colorKey: String,
+        excerptBn: String,
+        noteText: String,
+    ) = withContext(Dispatchers.IO) {
+        if (colorKey == "NONE" && noteText.isBlank()) {
+            if (existingId != 0L) bookDao.deleteAnnotationById(existingId)
+            return@withContext
+        }
+        bookDao.upsertAnnotation(
+            BookAnnotationEntity(
+                id = existingId,
+                anchorId = anchorId,
+                chapterId = chapterId,
+                highlightColorKey = colorKey,
+                excerptBn = excerptBn,
+                noteText = noteText,
+                updatedAtMs = System.currentTimeMillis(),
+            )
+        )
+    }
+
+    suspend fun deleteBookAnnotation(id: Long) = withContext(Dispatchers.IO) {
+        bookDao.deleteAnnotationById(id)
     }
 
     fun observeWordsByTopic(topicId: String): Flow<List<WordEntity>> =

@@ -6,6 +6,9 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.data.local.AppSettingsEntity
 import com.example.data.local.AttemptLogEntity
+import com.example.data.local.BookAnnotationEntity
+import com.example.data.local.BookBookmarkEntity
+import com.example.data.local.BookReadingStateEntity
 import com.example.data.local.BookmarkEntity
 import com.example.data.local.ContentAssetLoader
 import com.example.data.local.GrammarLessonEntity
@@ -20,6 +23,9 @@ import com.example.data.model.TopicDetailJson
 import com.example.data.preferences.ThemePreferencesRepository
 import com.example.data.preferences.themeDataStore
 import com.example.data.repository.SalatRepository
+import com.example.domain.BookBlock
+import com.example.domain.BookChapterMeta
+import com.example.domain.BookContentBuilder
 import com.example.domain.CategoryEngine
 import com.example.domain.QuizQuestion
 import com.example.domain.WordCategory
@@ -140,6 +146,7 @@ class SalatViewModel(application: Application) : AndroidViewModel(application) {
         bookmarkDao = db.bookmarkDao(),
         settingsDao = db.settingsDao(),
         grammarDao = db.grammarDao(),
+        bookDao = db.bookDao(),
         assetLoader = ContentAssetLoader(application),
     )
 
@@ -149,6 +156,18 @@ class SalatViewModel(application: Application) : AndroidViewModel(application) {
 
     private val _selectedGrammarDetail = MutableStateFlow<GrammarLessonJson?>(null)
     val selectedGrammarDetail: StateFlow<GrammarLessonJson?> = _selectedGrammarDetail.asStateFlow()
+
+    private val _bookContent = MutableStateFlow<Pair<List<BookChapterMeta>, List<BookBlock>>>(emptyList<BookChapterMeta>() to emptyList())
+    val bookContent: StateFlow<Pair<List<BookChapterMeta>, List<BookBlock>>> = _bookContent.asStateFlow()
+
+    val bookReadingState: StateFlow<BookReadingStateEntity> = repository.bookReadingState
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), BookReadingStateEntity())
+
+    val bookBookmarks: StateFlow<List<BookBookmarkEntity>> = repository.bookBookmarks
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+
+    val bookAnnotations: StateFlow<List<BookAnnotationEntity>> = repository.bookAnnotations
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
     private val _quizState = MutableStateFlow(QuizSessionState())
     val quizState: StateFlow<QuizSessionState> = _quizState.asStateFlow()
@@ -469,6 +488,59 @@ class SalatViewModel(application: Application) : AndroidViewModel(application) {
     fun recordGrammarQuiz(lessonId: String, results: List<Boolean>) {
         viewModelScope.launch {
             repository.recordGrammarQuizCompletion(lessonId, results)
+        }
+    }
+
+    fun ensureBookLoaded() {
+        if (_bookContent.value.second.isNotEmpty()) return
+        val state = uiState.value
+        if (state.topics.isEmpty() || state.words.isEmpty()) return
+        viewModelScope.launch {
+            val topicDetails = repository.loadAllTopicDetails(state.topics)
+            val grammarDetails = repository.loadAllGrammarDetails()
+            _bookContent.value = BookContentBuilder.assemble(
+                topics = state.topics,
+                topicDetails = topicDetails,
+                words = state.words,
+                grammarLessons = state.grammarLessons,
+                grammarDetails = grammarDetails,
+            )
+        }
+    }
+
+    fun updateBookReadingState(newState: BookReadingStateEntity) {
+        viewModelScope.launch {
+            repository.saveBookReadingState(newState)
+        }
+    }
+
+    fun toggleBookBookmark(
+        anchorId: String,
+        chapterId: String,
+        labelBn: String,
+        currentlyBookmarked: Boolean,
+    ) {
+        viewModelScope.launch {
+            repository.toggleBookBookmark(anchorId, chapterId, labelBn, currentlyBookmarked)
+        }
+    }
+
+    fun saveBookAnnotation(
+        existingId: Long,
+        anchorId: String,
+        chapterId: String,
+        colorKey: String,
+        excerptBn: String,
+        noteText: String,
+    ) {
+        viewModelScope.launch {
+            repository.saveBookAnnotation(existingId, anchorId, chapterId, colorKey, excerptBn, noteText)
+        }
+    }
+
+    fun deleteBookAnnotation(id: Long) {
+        viewModelScope.launch {
+            repository.deleteBookAnnotation(id)
         }
     }
 }

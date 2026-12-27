@@ -13,11 +13,13 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.AutoStories
 import androidx.compose.material.icons.outlined.BarChart
+import androidx.compose.material.icons.outlined.ImportContacts
 import androidx.compose.material.icons.outlined.MenuBook
 import androidx.compose.material.icons.outlined.Quiz
 import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material.icons.rounded.AutoStories
 import androidx.compose.material.icons.rounded.BarChart
+import androidx.compose.material.icons.rounded.ImportContacts
 import androidx.compose.material.icons.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material.icons.rounded.Settings
@@ -31,6 +33,7 @@ import androidx.compose.material3.NavigationRailItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -39,10 +42,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.data.local.GrammarLessonEntity
 import com.example.data.local.TopicEntity
+import com.example.ui.screens.BookScreen
 import com.example.ui.screens.BookmarksAndSearchScreen
 import com.example.ui.screens.GrammarDetailScreen
 import com.example.ui.screens.GrammarHubScreen
@@ -62,6 +68,7 @@ private enum class SalatTab(
 ) {
     TOPICS("বিষয়", Icons.Rounded.MenuBook, Icons.Outlined.MenuBook, "nav_topics"),
     GRAMMAR("ব্যাকরণ", Icons.Rounded.AutoStories, Icons.Outlined.AutoStories, "nav_grammar"),
+    BOOK("বই", Icons.Rounded.ImportContacts, Icons.Outlined.ImportContacts, "nav_book"),
     REVIEW("রিভিউ", Icons.Rounded.Quiz, Icons.Outlined.Quiz, "nav_review"),
     PROGRESS("অগ্রগতি", Icons.Rounded.BarChart, Icons.Outlined.BarChart, "nav_progress"),
     SETTINGS("সেটিংস", Icons.Rounded.Settings, Icons.Outlined.Settings, "nav_settings"),
@@ -75,11 +82,21 @@ fun SalatApp(viewModel: SalatViewModel) {
     val quizState by viewModel.quizState.collectAsStateWithLifecycle()
     val searchQuery by viewModel.searchQuery.collectAsStateWithLifecycle()
     val themePrefs by viewModel.themePrefs.collectAsStateWithLifecycle()
+    val bookContent by viewModel.bookContent.collectAsStateWithLifecycle()
+    val bookReadingState by viewModel.bookReadingState.collectAsStateWithLifecycle()
+    val bookBookmarks by viewModel.bookBookmarks.collectAsStateWithLifecycle()
+    val bookAnnotations by viewModel.bookAnnotations.collectAsStateWithLifecycle()
 
     var currentTab by remember { mutableStateOf(SalatTab.TOPICS) }
     var activeTopic by remember { mutableStateOf<TopicEntity?>(null) }
     var activeGrammarLesson by remember { mutableStateOf<GrammarLessonEntity?>(null) }
     var showSavedAndSearch by remember { mutableStateOf(false) }
+
+    LaunchedEffect(currentTab, uiState.isSeeding, uiState.topics.size, uiState.words.size) {
+        if (currentTab == SalatTab.BOOK && !uiState.isSeeding) {
+            viewModel.ensureBookLoaded()
+        }
+    }
 
     SalatArabicTheme(
         themePrefs = themePrefs,
@@ -257,6 +274,34 @@ fun SalatApp(viewModel: SalatViewModel) {
                             onOpenSearchBookmarks = { showSavedAndSearch = true },
                             modifier = innerMod,
                         )
+                        SalatTab.BOOK -> {
+                            val bookmarkedWordIds = remember(uiState.bookmarks) {
+                                uiState.bookmarks.filter { it.itemType == "word" }.map { it.itemId }.toSet()
+                            }
+                            BookScreen(
+                                chapters = bookContent.first,
+                                blocks = bookContent.second,
+                                readingState = bookReadingState,
+                                bookmarks = bookBookmarks,
+                                annotations = bookAnnotations,
+                                wordProgressMap = uiState.progressMap,
+                                bookmarkedWordIds = bookmarkedWordIds,
+                                allGrammarLessons = uiState.grammarLessons,
+                                wordGrammarLinks = uiState.wordGrammarLinks,
+                                onUpdateReadingState = viewModel::updateBookReadingState,
+                                onToggleBookBookmark = viewModel::toggleBookBookmark,
+                                onSaveAnnotation = viewModel::saveBookAnnotation,
+                                onDeleteAnnotation = viewModel::deleteBookAnnotation,
+                                onToggleWordBookmark = { word ->
+                                    viewModel.toggleBookmark("word", word.id, word.id in bookmarkedWordIds)
+                                },
+                                onOpenGrammarLesson = { lesson ->
+                                    activeGrammarLesson = lesson
+                                    viewModel.openGrammarLesson(lesson.id)
+                                },
+                                modifier = innerMod,
+                            )
+                        }
                         SalatTab.REVIEW -> ReviewHubScreen(
                             uiState = uiState,
                             onStartReview = { topicId, category, count ->
@@ -339,7 +384,13 @@ fun SalatApp(viewModel: SalatViewModel) {
                                         )
                                     },
                                     label = {
-                                        Text(text = tab.labelBn, style = MaterialTheme.typography.labelSmall)
+                                        Text(
+                                            text = tab.labelBn,
+                                            style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp),
+                                            maxLines = 1,
+                                            softWrap = false,
+                                            overflow = TextOverflow.Ellipsis,
+                                        )
                                     },
                                     modifier = Modifier.testTag(tab.tag),
                                 )
