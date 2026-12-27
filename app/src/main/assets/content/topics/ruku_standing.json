@@ -1,0 +1,130 @@
+{
+  "id": "ruku_standing",
+  "titleBn": "রুকু ও সোজা হয়ে দাঁড়ানো",
+  "titleAr": "الرُّكُوعُ وَالقَوْمَةُ",
+  "section": "salat",
+  "postureKey": "ruku",
+  "verificationStatus": "verified_hadith",
+  "sourceName": "সহিহ মুসলিম ও আবু দাউদ",
+  "sourceRef": "মুসলিম ৭৭২, ৪৭৬",
+  "introBn": "রুকুতে মাথা ও পিঠ সমান রেখে আল্লাহর মহত্ত্বের কথা বলা হয়—‘সুবহানা রাব্বিয়াল আজিম’। এরপর সোজা হয়ে দাঁড়িয়ে (কওমা) প্রশংসার ঘোষণা দেওয়া হয়—‘সামিআল্লাহু লিমান হামিদাহ’ ও ‘রাব্বানা ওয়া লাকাল হামদ’।",
+  "introSource": "সহিহ মুসলিম ৭৭২, ৪৭৬",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘رَبِّيَ’ শব্দের শেষে ‘يَ’ মানে ‘আমার’। তাই অর্থ—‘আমার রব’।",
+    "medium": "‘سَمِعَ’ অতীতকালের ক্রিয়া (শোনেন)। ‘لِمَنْ’ = ‘তার জন্য, যে’।",
+    "advanced": "‘الْعَظِيم’ অর্থ ‘সুমহান’, আর ‘الْحَمْدُ’ অর্থ ‘সকল প্রশংসা’। রুকুতে বিনয়ের সাথে বড়ত্বের স্বীকৃতি দেওয়া হয়।"
+  },
+  "words": [
+    {
+      "id": "ruk_01",
+      "orderIndex": 1,
+      "arabic": "سُبْحَانَ",
+      "transliterationBn": "সুবহানা",
+      "meaningBn": "পবিত্রতা ঘোষণা",
+      "level": "easy",
+      "root": "س ب ح",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "সকল ত্রুটি থেকে আল্লাহকে পবিত্র ঘোষণা করা।",
+      "otherQuranExampleAr": "سُبْحَـٰنَ ٱلَّذِى أَسْرَىٰ بِعَبْدِهِۦ",
+      "otherQuranExampleRef": "কুরআন ১৭:১",
+      "otherQuranExampleMeaningBn": "পবিত্র তিনি, যিনি তাঁর বান্দাকে রাত্রিভ্রমণ করিয়েছেন।"
+    },
+    {
+      "id": "ruk_02",
+      "orderIndex": 2,
+      "arabic": "رَبِّيَ",
+      "transliterationBn": "রাব্বিয়া",
+      "meaningBn": "আমার রব",
+      "level": "easy",
+      "root": "ر ب ب",
+      "partOfSpeechBn": "বিশেষ্য + সর্বনাম",
+      "grammarBn": "‘رَبّ’ + ‘يَ’ (আমার)।",
+      "otherQuranExampleAr": "إِنَّ رَبِّى قَرِيبٌ مُّجِيبٌ",
+      "otherQuranExampleRef": "কুরআন ১১:৬১",
+      "otherQuranExampleMeaningBn": "নিশ্চয় আমার রব নিকটবর্তী, প্রার্থনা কবুলকারী।"
+    },
+    {
+      "id": "ruk_03",
+      "orderIndex": 3,
+      "arabic": "الْعَظِيمِ",
+      "transliterationBn": "আল-আজিম",
+      "meaningBn": "সুমহান",
+      "level": "medium",
+      "root": "ع ظ م",
+      "partOfSpeechBn": "বিশেষণ",
+      "grammarBn": "যাঁর মহত্ত্বের কোনো সীমা নেই।",
+      "otherQuranExampleAr": "وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+      "otherQuranExampleRef": "কুরআন ২:২৫৫",
+      "otherQuranExampleMeaningBn": "তিনিই সুউচ্চ, সুমহান।"
+    },
+    {
+      "id": "ruk_04",
+      "orderIndex": 4,
+      "arabic": "سَمِعَ",
+      "transliterationBn": "সামি‘আ",
+      "meaningBn": "তিনি শুনেছেন",
+      "level": "medium",
+      "root": "س م ع",
+      "partOfSpeechBn": "অতীত ক্রিয়া",
+      "grammarBn": "এখানে ‘শোনা’ মানে কেবল শব্দ নয়, সাড়া দেওয়া ও কবুল করা।",
+      "otherQuranExampleAr": "قَدْ سَمِعَ ٱللَّهُ قَوْلَ ٱلَّتِى",
+      "otherQuranExampleRef": "কুরআন ৫৮:১",
+      "otherQuranExampleMeaningBn": "নিশ্চয় আল্লাহ সেই নারীর কথা শুনেছেন।"
+    },
+    {
+      "id": "ruk_05",
+      "orderIndex": 5,
+      "arabic": "حَمِدَهُ",
+      "transliterationBn": "হামিদাহু",
+      "meaningBn": "তাঁর প্রশংসা করেছে",
+      "level": "advanced",
+      "root": "ح م د",
+      "partOfSpeechBn": "অতীত ক্রিয়া + সর্বনাম",
+      "grammarBn": "শেষে ‘هُ’ অর্থ ‘তাঁর’ (আল্লাহর)।",
+      "otherQuranExampleAr": "وَإِن مِّن شَىْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِۦ",
+      "otherQuranExampleRef": "কুরআন ১৭:৪৪",
+      "otherQuranExampleMeaningBn": "এমন কিছুই নেই যা তাঁর প্রশংসাসহ পবিত্রতা ঘোষণা করে না।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+      "meaningBn": "আমার সুমহান রব সকল ত্রুটি থেকে পবিত্র।",
+      "sourceRef": "সহিহ মুসলিম ৭৭২",
+      "wordIds": ["ruk_01", "ruk_02", "ruk_03"]
+    },
+    {
+      "index": 2,
+      "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+      "meaningBn": "যে তাঁর প্রশংসা করে, আল্লাহ তার কথা শোনেন ও কবুল করেন।",
+      "sourceRef": "সহিহ বুখারি ৭৮৯",
+      "wordIds": ["ruk_04", "ruk_05"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "কওমার সংক্ষিপ্ত প্রশংসা",
+    "arabic": "رَبَّنَا وَلَكَ الْحَمْدُ",
+    "meaningBn": "হে আমাদের রব, সকল প্রশংসা আপনারই জন্য।",
+    "source": "সহিহ বুখারি ৭৮৯",
+    "verificationStatus": "verified_hadith"
+  },
+  "story": {
+    "titleBn": "সিজদার আগে নম্রতার শিক্ষা",
+    "bodyBn": "সহিহ মুসলিম ৪৭৯-এ বর্ণিত আছে যে রুকুতে নবিজি (সা.) রবের মহত্ত্ব ঘোষণা করতে বলেছেন—যাতে আমরা বুঝতে পারি, বড়ত্ব কেবল আল্লাহর। রুকু থেকে উঠে দাঁড়ালে যখন বলি ‘সামিআল্লাহু লিমান হামিদাহ’, তখন মনে প্রশান্তি আসে যে আল্লাহ আমাদের প্রশংসা শুনছেন।",
+    "source": "সহিহ মুসলিম ৪৭৯",
+    "verificationStatus": "verified_hadith"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "‘আল-আজিম’ শব্দের মূল অক্ষর কী?",
+      "answerBn": "ع ظ م (মহান বা বড়)"
+    },
+    {
+      "promptBn": "‘সামিআল্লাহু লিমান হামিদাহ’ অর্থ কী?",
+      "answerBn": "যে আল্লাহর প্রশংসা করে, আল্লাহ তার কথা শোনেন।"
+    }
+  ]
+}

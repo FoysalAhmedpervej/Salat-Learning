@@ -1,0 +1,186 @@
+{
+  "id": "surah_nas",
+  "titleBn": "সূরা আন-নাস",
+  "titleAr": "سُورَةُ النَّاسِ",
+  "section": "surah",
+  "postureKey": "qiyam",
+  "verificationStatus": "verified_tanzil",
+  "sourceName": "তানজিল কুরআন (উসমানি)",
+  "sourceRef": "সূরা ১১৪, আয়াত ১–৬",
+  "introBn": "কুরআনের শেষ সূরা আন-নাস-এ মানুষের মনের ভেতরের গোপন কুমন্ত্রণা (ওয়াসওয়াসা) থেকে আল্লাহর তিনটি গুণের মাধ্যমে আশ্রয় চাওয়া হয়েছে—প্রতিপালক, অধিপতি ও প্রকৃত উপাস্য।",
+  "introSource": "কুরআন ১১৪:১–৬ (তানজিল উসমানি)",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘ٱلنَّاسِ’ (মানুষ) শব্দটি সূরাটিতে ছয়বার এসেছে—এটি ‘مُضَافٌ إِلَيْهِ’ হওয়ায় প্রতিবার শেষে যের।",
+    "medium": "‘ٱلَّذِي’ একটি সম্বন্ধ সর্বনাম—অর্থ ‘যে/যিনি’।",
+    "advanced": "‘الْخَنَّاسِ’ মানে ‘যে গোপনে লুকিয়ে পড়ে’—আল্লাহর স্মরণ করলে কুমন্ত্রণাদাতা পিছিয়ে যায়।"
+  },
+  "words": [
+    {
+      "id": "nas_01",
+      "orderIndex": 1,
+      "arabic": "ٱلنَّاسِ",
+      "transliterationBn": "আন-নাসি",
+      "meaningBn": "মানুষের",
+      "level": "easy",
+      "root": "ن و س",
+      "partOfSpeechBn": "বিশেষ্য (সমষ্টিবাচক)",
+      "grammarBn": "সমগ্র মানবজাতি বোঝাতে ব্যবহৃত।",
+      "otherQuranExampleAr": "يَـٰأَيُّهَا ٱلنَّاسُ ٱعْبُدُوا۟ رَبَّكُمُ",
+      "otherQuranExampleRef": "কুরআন ২:২১",
+      "otherQuranExampleMeaningBn": "হে মানুষ, তোমরা তোমাদের রবের ইবাদত করো।"
+    },
+    {
+      "id": "nas_02",
+      "orderIndex": 2,
+      "arabic": "مَلِكِ",
+      "transliterationBn": "মালিকি",
+      "meaningBn": "অধিপতি / বাদশাহ",
+      "level": "easy",
+      "root": "م ل ك",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "সকল ক্ষমতার প্রকৃত মালিক।",
+      "otherQuranExampleAr": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+      "otherQuranExampleRef": "কুরআন ১:৪",
+      "otherQuranExampleMeaningBn": "বিচার দিনের মালিক।"
+    },
+    {
+      "id": "nas_03",
+      "orderIndex": 3,
+      "arabic": "إِلَٰهِ",
+      "transliterationBn": "ইলাহি",
+      "meaningBn": "উপাস্য",
+      "level": "easy",
+      "root": "أ ل ه",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "যিনি কেবল ভালোবাসা ও ইবাদতের যোগ্য।",
+      "otherQuranExampleAr": "وَلَا إِلَٰهَ غَيْرُكَ",
+      "otherQuranExampleRef": "সুনান আবু দাউদ ৭৭৫",
+      "otherQuranExampleMeaningBn": "আপনি ছাড়া কোনো উপাস্য নেই।"
+    },
+    {
+      "id": "nas_04",
+      "orderIndex": 4,
+      "arabic": "ٱلْوَسْوَاسِ",
+      "transliterationBn": "আল-ওয়াসওয়াসি",
+      "meaningBn": "কুমন্ত্রণাদাতা",
+      "level": "medium",
+      "root": "و س و س",
+      "partOfSpeechBn": "বিশেষ্য (চার-অক্ষরী মূল)",
+      "grammarBn": "মনে বারবার গোপনে খারাপ চিন্তা জাগিয়ে তোলা।",
+      "otherQuranExampleAr": "فَوَسْوَسَ لَهُمَا ٱلشَّيْطَـٰنُ",
+      "otherQuranExampleRef": "কুরআন ৭:২০",
+      "otherQuranExampleMeaningBn": "অতঃপর শয়তান তাদের কুমন্ত্রণা দিল।"
+    },
+    {
+      "id": "nas_05",
+      "orderIndex": 5,
+      "arabic": "ٱلْخَنَّاسِ",
+      "transliterationBn": "আল-খান্নাসি",
+      "meaningBn": "যে পিছিয়ে লুকায়",
+      "level": "advanced",
+      "root": "خ ن س",
+      "partOfSpeechBn": "বিশেষণ",
+      "grammarBn": "আল্লাহর নাম স্মরণ করলে যে সরে পড়ে।",
+      "otherQuranExampleAr": "فَلَا أُقْسِمُ بِٱلْخُنَّسِ",
+      "otherQuranExampleRef": "কুরআন ৮১:১৫",
+      "otherQuranExampleMeaningBn": "আমি অদৃশ্য হয়ে যাওয়া তারকার শপথ করি।"
+    },
+    {
+      "id": "nas_06",
+      "orderIndex": 6,
+      "arabic": "صُدُورِ",
+      "transliterationBn": "সুদুরি",
+      "meaningBn": "বক্ষসমূহ / অন্তর",
+      "level": "medium",
+      "root": "ص د ر",
+      "partOfSpeechBn": "বহুবচন বিশেষ্য",
+      "grammarBn": "একবচন ‘صَدْر’ (বক্ষ/হৃদয়)।",
+      "otherQuranExampleAr": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+      "otherQuranExampleRef": "কুরআন ৯৪:১",
+      "otherQuranExampleMeaningBn": "আমি কি আপনার বক্ষ প্রশস্ত করে দিইনি?"
+    },
+    {
+      "id": "nas_07",
+      "orderIndex": 7,
+      "arabic": "ٱلْجِنَّةِ",
+      "transliterationBn": "আল-জিন্নাতি",
+      "meaningBn": "জিন জাতি",
+      "level": "medium",
+      "root": "ج ن ن",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "‘ج ن ن’ মূল অর্থ আড়ালে থাকা বা অদৃশ্য।",
+      "otherQuranExampleAr": "وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ",
+      "otherQuranExampleRef": "কুরআন ৫১:৫৬",
+      "otherQuranExampleMeaningBn": "আমি জিন ও মানুষকে সৃষ্টি করেছি।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+      "meaningBn": "বলুন, আমি মানুষের প্রতিপালকের আশ্রয় চাই।",
+      "sourceRef": "১১৪:১ (তানজিল উসমানি)",
+      "wordIds": ["nas_01"]
+    },
+    {
+      "index": 2,
+      "arabic": "مَلِكِ ٱلنَّاسِ",
+      "meaningBn": "মানুষের অধিপতির।",
+      "sourceRef": "১১৪:২ (তানজিল উসমানি)",
+      "wordIds": ["nas_02", "nas_01"]
+    },
+    {
+      "index": 3,
+      "arabic": "إِلَٰهِ ٱلنَّاسِ",
+      "meaningBn": "মানুষের উপাস্যের।",
+      "sourceRef": "১১৪:৩ (তানজিল উসমানি)",
+      "wordIds": ["nas_03", "nas_01"]
+    },
+    {
+      "index": 4,
+      "arabic": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ",
+      "meaningBn": "কুমন্ত্রণাদাতার অনিষ্ট থেকে, যে পিছিয়ে লুকিয়ে পড়ে।",
+      "sourceRef": "১১৪:৪ (তানজিল উসমানি)",
+      "wordIds": ["nas_04", "nas_05"]
+    },
+    {
+      "index": 5,
+      "arabic": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
+      "meaningBn": "যে মানুষের অন্তরে কুমন্ত্রণা দেয়।",
+      "sourceRef": "১১৪:৫ (তানজিল উসমানি)",
+      "wordIds": ["nas_06", "nas_01"]
+    },
+    {
+      "index": 6,
+      "arabic": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+      "meaningBn": "জিন ও মানুষের মধ্য থেকে।",
+      "sourceRef": "১১৪:৬ (তানজিল উসমানি)",
+      "wordIds": ["nas_07", "nas_01"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "অন্তরের প্রশান্তির দোয়া",
+    "arabic": "رَبِّ ٱشْرَحْ لِى صَدْرِى",
+    "meaningBn": "হে আমার রব, আমার বক্ষকে প্রশস্ত করে দিন।",
+    "source": "কুরআন ২০:২৫",
+    "verificationStatus": "verified_tanzil"
+  },
+  "story": {
+    "titleBn": "অন্তরের কুমন্ত্রণা ও আল্লাহর স্মরণ",
+    "bodyBn": "সূরা আন-নাস মনে করিয়ে দেয় যে খারাপ চিন্তা আসাটাই পাপ নয়; বরং আল্লাহর স্মরণ করলে কুমন্ত্রণাদাতা পিছিয়ে লুকিয়ে পড়ে। তাই সালাতে মন বিক্ষিপ্ত হলে শান্তভাবে অর্থের দিকে ফিরে আসাই উত্তম।",
+    "source": "কুরআন ১১৪:১–৬",
+    "verificationStatus": "verified_tanzil"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "সূরা আন-নাসে আল্লাহর কোন তিনটি গুণ এসেছে?",
+      "answerBn": "রব (প্রতিপালক), মালিক (অধিপতি) ও ইলাহ (উপাস্য)।"
+    },
+    {
+      "promptBn": "‘আল-খান্নাস’ অর্থ কী?",
+      "answerBn": "যে আল্লাহর স্মরণে পিছিয়ে লুকিয়ে পড়ে।"
+    }
+  ]
+}

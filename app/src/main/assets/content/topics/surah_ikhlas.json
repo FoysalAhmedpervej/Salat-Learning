@@ -1,0 +1,172 @@
+{
+  "id": "surah_ikhlas",
+  "titleBn": "সূরা আল-ইখলাস",
+  "titleAr": "سُورَةُ الْإِخْلَاصِ",
+  "section": "surah",
+  "postureKey": "qiyam",
+  "verificationStatus": "verified_tanzil",
+  "sourceName": "তানজিল কুরআন (উসমানি)",
+  "sourceRef": "সূরা ১১২, আয়াত ১–৪",
+  "introBn": "সূরা আল-ইখলাস তাওহিদ বা আল্লাহর একত্ববাদের বিশুদ্ধ পরিচয়। সহিহ বুখারি ও মুসলিমের বর্ণনা অনুযায়ী এটি মর্যাদার দিক থেকে কুরআনের এক-তৃতীয়াংশের সমতুল্য।",
+  "introSource": "কুরআন ১১২:১–৪ (তানজিল উসমানি); সহিহ বুখারি ৫০১৩",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘قُلْ’ একটি আদেশ ক্রিয়া—‘বলো’। ‘هُوَ’ অর্থ ‘তিনি’ (পুংলিঙ্গ একবচন সর্বনাম)।",
+    "medium": "‘لَمْ’ অতীতকালের না-বোধক অব্যয়—এটি বর্তমান ক্রিয়ার আগে বসে অতীতের নেতিবাচক অর্থ তৈরি করে।",
+    "advanced": "‘يَلِدْ’ (জন্ম দিয়েছেন) ও ‘يُولَدْ’ (জন্ম নিয়েছেন)—প্রথমটি কর্তৃবাচ্য, পরেরটি কর্মবাচ্য। ‘كُفُوًا’ অর্থ সমকক্ষ বা তুল্য।"
+  },
+  "words": [
+    {
+      "id": "ikh_01",
+      "orderIndex": 1,
+      "arabic": "قُلْ",
+      "transliterationBn": "কুল",
+      "meaningBn": "বলো",
+      "level": "easy",
+      "root": "ق و ل",
+      "partOfSpeechBn": "আদেশ ক্রিয়া",
+      "grammarBn": "স্পষ্টভাবে ঘোষণা করার নির্দেশ।",
+      "otherQuranExampleAr": "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+      "otherQuranExampleRef": "কুরআন ১১৪:১",
+      "otherQuranExampleMeaningBn": "বলো, আমি মানুষের রবের আশ্রয় চাই।"
+    },
+    {
+      "id": "ikh_02",
+      "orderIndex": 2,
+      "arabic": "هُوَ",
+      "transliterationBn": "হুওয়া",
+      "meaningBn": "তিনি",
+      "level": "easy",
+      "root": "—",
+      "partOfSpeechBn": "সর্বনাম (দমির)",
+      "grammarBn": "একবচন তৃতীয় পুরুষ সর্বনাম।",
+      "otherQuranExampleAr": "هُوَ ٱلْأَوَّلُ وَٱلْءَاخِرُ",
+      "otherQuranExampleRef": "কুরআন ৫৭:৩",
+      "otherQuranExampleMeaningBn": "তিনিই প্রথম ও তিনিই শেষ।"
+    },
+    {
+      "id": "ikh_03",
+      "orderIndex": 3,
+      "arabic": "أَحَدٌ",
+      "transliterationBn": "আহাদুন",
+      "meaningBn": "একক / অদ্বিতীয়",
+      "level": "easy",
+      "root": "و ح د",
+      "partOfSpeechBn": "বিশেষণ",
+      "grammarBn": "শুধু সংখ্যায় এক নয়, বরং তাঁর কোনো শরিক বা অংশীদার নেই।",
+      "otherQuranExampleAr": "وَإِلَـٰهُكُمْ إِلَـٰهٌ وَٰحِدٌ",
+      "otherQuranExampleRef": "কুরআন ২:১৬৩",
+      "otherQuranExampleMeaningBn": "তোমাদের উপাস্য একক উপাস্য।"
+    },
+    {
+      "id": "ikh_04",
+      "orderIndex": 4,
+      "arabic": "ٱلصَّمَدُ",
+      "transliterationBn": "আস-সামাদু",
+      "meaningBn": "অমুখাপেক্ষী আশ্রয়",
+      "level": "medium",
+      "root": "ص م د",
+      "partOfSpeechBn": "বিশেষণ",
+      "grammarBn": "যাঁর কাছে সবাই প্রয়োজন পূরণের জন্য ফিরে যায়, কিন্তু তিনি কারও মুখাপেক্ষী নন।",
+      "otherQuranExampleAr": "وَٱللَّهُ ٱلْغَنِىُّ وَأَنتُمُ ٱلْفُقَرَآءُ",
+      "otherQuranExampleRef": "কুরআন ৪৭:৩৮",
+      "otherQuranExampleMeaningBn": "আল্লাহ অমুখাপেক্ষী, আর তোমরা অভাবগ্রস্ত।"
+    },
+    {
+      "id": "ikh_05",
+      "orderIndex": 5,
+      "arabic": "يَلِدْ",
+      "transliterationBn": "ইয়ালিদ",
+      "meaningBn": "তিনি জন্ম দিয়েছেন",
+      "level": "medium",
+      "root": "و ل د",
+      "partOfSpeechBn": "বর্তমান ক্রিয়া (মাজজুম)",
+      "grammarBn": "‘لَمْ’ থাকার কারণে শেষে সুকুন এসেছে।",
+      "otherQuranExampleAr": "فَلَمَّا وَلَدَتْهَا",
+      "otherQuranExampleRef": "কুরআন ৩:৩৬",
+      "otherQuranExampleMeaningBn": "অতঃপর যখন তিনি তাকে প্রসব করলেন।"
+    },
+    {
+      "id": "ikh_06",
+      "orderIndex": 6,
+      "arabic": "يُولَدْ",
+      "transliterationBn": "ইউলাদ",
+      "meaningBn": "তিনি জন্ম নিয়েছেন",
+      "level": "advanced",
+      "root": "و ل د",
+      "partOfSpeechBn": "কর্মবাচ্য ক্রিয়া",
+      "grammarBn": "শুরুতে পেশ (দাম্মা) থাকায় কর্মবাচ্য রূপ বোঝায়।",
+      "otherQuranExampleAr": "سَلَـٰمٌ عَلَيْهِ يَوْمَ وُلِدَ",
+      "otherQuranExampleRef": "কুরআন ১৯:১৫",
+      "otherQuranExampleMeaningBn": "তাঁর ওপর শান্তি যেদিন তিনি জন্মেছেন।"
+    },
+    {
+      "id": "ikh_07",
+      "orderIndex": 7,
+      "arabic": "كُفُوًا",
+      "transliterationBn": "কুফুওয়ান",
+      "meaningBn": "সমকক্ষ / সমতুল্য",
+      "level": "advanced",
+      "root": "ك ف أ",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "কোনো কিছুই আল্লাহর সমান বা তুলনীয় নয়।",
+      "otherQuranExampleAr": "لَيْسَ كَمِثْلِهِۦ شَىْءٌ",
+      "otherQuranExampleRef": "কুরআন ৪২:১১",
+      "otherQuranExampleMeaningBn": "তাঁর সদৃশ কিছুই নেই।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "meaningBn": "বলুন, তিনি আল্লাহ, একক।",
+      "sourceRef": "১১২:১ (তানজিল উসমানি)",
+      "wordIds": ["ikh_01", "ikh_02", "ikh_03"]
+    },
+    {
+      "index": 2,
+      "arabic": "ٱللَّهُ ٱلصَّمَدُ",
+      "meaningBn": "আল্লাহ অমুখাপেক্ষী (সবার আশ্রয়)।",
+      "sourceRef": "১১২:২ (তানজিল উসমানি)",
+      "wordIds": ["ikh_04"]
+    },
+    {
+      "index": 3,
+      "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+      "meaningBn": "তিনি কাউকে জন্ম দেননি এবং কারও থেকে জন্ম নেননি।",
+      "sourceRef": "১১২:৩ (তানজিল উসমানি)",
+      "wordIds": ["ikh_05", "ikh_06"]
+    },
+    {
+      "index": 4,
+      "arabic": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌ",
+      "meaningBn": "এবং তাঁর সমকক্ষ কেউ নেই।",
+      "sourceRef": "১১২:৪ (তানজিল উসমানি)",
+      "wordIds": ["ikh_07", "ikh_03"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "তাওহিদের জিকির",
+    "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ",
+    "meaningBn": "আল্লাহ ছাড়া কোনো সত্য উপাস্য নেই, তিনি একক, তাঁর কোনো শরিক নেই।",
+    "source": "সহিহ বুখারি ৮৪৪",
+    "verificationStatus": "verified_hadith"
+  },
+  "story": {
+    "titleBn": "সূরা আল-ইখলাসের ভালোবাসা",
+    "bodyBn": "সহিহ বুখারি ৭৩৭৫-এ বর্ণিত, এক সাহাবি প্রতিটি রাকাতে সূরা ইখলাস পড়তেন কারণ তাতে রহমানের গুণাবলি রয়েছে এবং তিনি তা ভালোবাসতেন। নবিজি (সা.) বললেন—‘তাকে জানিয়ে দাও, আল্লাহও তাকে ভালোবাসেন।’",
+    "source": "সহিহ বুখারি ৭৩৭৫",
+    "verificationStatus": "verified_hadith"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "‘আস-সামাদ’ অর্থ কী?",
+      "answerBn": "অমুখাপেক্ষী, যাঁর কাছে সবাই প্রয়োজন পূরণে ফিরে যায়।"
+    },
+    {
+      "promptBn": "‘ইয়ালিদ’ ও ‘ইউলাদ’ এর পার্থক্য কী?",
+      "answerBn": "ইয়ালিদ = জন্ম দিয়েছেন; ইউলাদ = জন্ম নিয়েছেন (কর্মবাচ্য)।"
+    }
+  ]
+}

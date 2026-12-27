@@ -1,0 +1,137 @@
+{
+  "id": "niyyah_takbir",
+  "titleBn": "নিয়ত ও তাকবিরে তাহরিমা",
+  "titleAr": "النِّيَّةُ وَتَكْبِيرَةُ الإِحْرَامِ",
+  "section": "salat",
+  "postureKey": "qiyam",
+  "verificationStatus": "verified_hadith",
+  "sourceName": "সহিহ বুখারি ও মুসলিম",
+  "sourceRef": "বুখারি ১, ৭৩৫; মুসলিম ৩৯১",
+  "introBn": "সালাতের শুরু হয় মনের নিয়ত (সংকল্প) দিয়ে, মুখে কোনো নির্দিষ্ট আরবি বাক্য উচ্চারণ করা বাধ্যতামূলক নয়। এরপর হাত তুলে ‘আল্লাহু আকবার’ বললে সালাত শুরু হয় এবং দুনিয়ার অন্য সব কাজ নিষিদ্ধ হয়ে যায়—একেই তাকবিরে তাহরিমা বলে।",
+  "introSource": "সহিহ বুখারি ১ (কাজের ফলাফল নিয়তের ওপর); সহিহ মুসলিম ৪৯৮",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘اللَّهُ أَكْبَرُ’ একটি সহজ নামবাচক বাক্য (জুমলা ইসমিয়া)। কোনো ক্রিয়া ছাড়াই ‘আল্লাহ সবচেয়ে মহান’ বোঝায়।",
+    "medium": "‘أَكْبَرُ’ হলো ‘আফ‘আলু’ ওজনের তুলনামূলক শব্দ (ইসম তাফদিল)। অর্থাৎ কেবল বড় নয়, সবকিছুর চেয়ে মহান।",
+    "advanced": "‘نِيَّة’ শব্দটির মূল অক্ষর ‘ن و ي’—কোনো কাজের দিকে মনের স্থির ইচ্ছা করা। আর ‘تَحْرِيم’ অর্থ সালাতের বাইরের কাজ হারাম/নিষিদ্ধ হয়ে যাওয়া।"
+  },
+  "words": [
+    {
+      "id": "tak_01",
+      "orderIndex": 1,
+      "arabic": "ٱللَّهُ",
+      "transliterationBn": "আল্লাহু",
+      "meaningBn": "আল্লাহ",
+      "level": "easy",
+      "root": "أ ل ه",
+      "partOfSpeechBn": "বিশেষ্য (মুবতাদা)",
+      "grammarBn": "বাক্যের উদ্দেশ্য (মুবতাদা) হওয়ায় শেষে পেশ (দাম্মা) হয়েছে।",
+      "otherQuranExampleAr": "ٱللَّهُ لَا إِلَـٰهَ إِلَّا هُوَ",
+      "otherQuranExampleRef": "কুরআন ২:২৫৫",
+      "otherQuranExampleMeaningBn": "আল্লাহ—তিনি ছাড়া কোনো উপাস্য নেই।"
+    },
+    {
+      "id": "tak_02",
+      "orderIndex": 2,
+      "arabic": "أَكْبَرُ",
+      "transliterationBn": "আকবারু",
+      "meaningBn": "সর্বমহান / সবচেয়ে বড়",
+      "level": "easy",
+      "root": "ك ب ر",
+      "partOfSpeechBn": "তুলনামূলক বিশেষণ",
+      "grammarBn": "‘أَفْعَلُ’ ওজনে ‘সবকিছুর চেয়ে মহান’ বোঝায়।",
+      "otherQuranExampleAr": "وَلَذِكْرُ ٱللَّهِ أَكْبَرُ",
+      "otherQuranExampleRef": "কুরআন ২৯:৪৫",
+      "otherQuranExampleMeaningBn": "আর আল্লাহর স্মরণই সবচেয়ে বড়।"
+    },
+    {
+      "id": "tak_03",
+      "orderIndex": 3,
+      "arabic": "تَكْبِيرٌ",
+      "transliterationBn": "তাকবিরুন",
+      "meaningBn": "মহিমা ঘোষণা করা",
+      "level": "medium",
+      "root": "ك ب ر",
+      "partOfSpeechBn": "ক্রিয়াবাচক বিশেষ্য (মাসদার)",
+      "grammarBn": "একই মূল ‘ك ب ر’ থেকে এসেছে—‘আল্লাহু আকবার’ বলা।",
+      "otherQuranExampleAr": "وَكَبِّرْهُ تَكْبِيرًا",
+      "otherQuranExampleRef": "কুরআন ১৭:১১১",
+      "otherQuranExampleMeaningBn": "এবং তাঁর পূর্ণ মহিমা ঘোষণা করো।"
+    },
+    {
+      "id": "tak_04",
+      "orderIndex": 4,
+      "arabic": "نِيَّةٌ",
+      "transliterationBn": "নিয়্যাতুন",
+      "meaningBn": "মনের সংকল্প",
+      "level": "medium",
+      "root": "ن و ي",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "অন্তরের সচেতন উদ্দেশ্য—এটি মুখে উচ্চারণ করা জরুরি নয়।",
+      "otherQuranExampleAr": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ",
+      "otherQuranExampleRef": "সহিহ বুখারি ১",
+      "otherQuranExampleMeaningBn": "নিশ্চয় সকল কাজ নিয়তের ওপর নির্ভরশীল।"
+    },
+    {
+      "id": "tak_05",
+      "orderIndex": 5,
+      "arabic": "قِيَامٌ",
+      "transliterationBn": "কিয়ামুন",
+      "meaningBn": "দাঁড়িয়ে থাকা",
+      "level": "medium",
+      "root": "ق و م",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "সালাতে স্থির হয়ে আল্লাহর সামনে দাঁড়ানোর অবস্থা।",
+      "otherQuranExampleAr": "وَقُومُوا۟ لِلَّهِ قَـٰنِتِينَ",
+      "otherQuranExampleRef": "কুরআন ২:২৩৮",
+      "otherQuranExampleMeaningBn": "আর আল্লাহর সামনে বিনীত হয়ে দাঁড়াও।"
+    },
+    {
+      "id": "tak_06",
+      "orderIndex": 6,
+      "arabic": "إِحْرَامٌ",
+      "transliterationBn": "ইহরামুন",
+      "meaningBn": "বাইরের কাজ নিষিদ্ধ করা",
+      "level": "advanced",
+      "root": "ح ر م",
+      "partOfSpeechBn": "চতুর্থ ফর্ম মাসদার",
+      "grammarBn": "‘তাকবিরে তাহরিমা’ বলার সাথে সাথে দুনিয়ার কথা ও কাজ সালাতের জন্য নিষিদ্ধ হয়ে যায়।",
+      "otherQuranExampleAr": "تَحْرِيمُهَا التَّكْبِيرُ",
+      "otherQuranExampleRef": "সুনান আবু দাউদ ৬১",
+      "otherQuranExampleMeaningBn": "সালাতের নিষিদ্ধকরণ (শুরু) হলো তাকবির।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "ٱللَّهُ أَكْبَرُ",
+      "meaningBn": "আল্লাহ সবচেয়ে মহান।",
+      "sourceRef": "সহিহ মুসলিম ৩৯১, ৪৯৮",
+      "wordIds": ["tak_01", "tak_02"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "হৃদয়ের একাগ্রতা চাওয়ার দোয়া",
+    "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الثَّبَاتَ فِي الأَمْرِ",
+    "meaningBn": "হে আল্লাহ, আমি আপনার কাছে প্রতিটি কাজে অবিচলতা চাই।",
+    "source": "সুনান নাসায়ি ১৩০৪ (যাচাইকৃত হাদিস সূত্র; পূর্ণ সনদ যাচাই প্রয়োজন)",
+    "verificationStatus": "needs_verification"
+  },
+  "story": {
+    "titleBn": "একটি শব্দই সবকিছু ছোট করে দেয়",
+    "bodyBn": "সহিহ বুখারির প্রথম হাদিসে নবিজি (সা.) স্মরণ করিয়ে দিয়েছেন যে প্রতিটি কাজের মূল্য নির্ভর করে নিয়তের ওপর। তাই আমরা যখন সালাতের শুরুতে ‘আল্লাহু আকবার’ বলি, তখন যেন মনে মনে স্বীকার করি—আমাদের চিন্তা, পড়াশোনা বা দুশ্চিন্তার চেয়েও আল্লাহ অনেক বড়।",
+    "source": "সহিহ বুখারি ১",
+    "verificationStatus": "verified_hadith"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "‘আকবারু’ শব্দের মূল অক্ষর কী?",
+      "answerBn": "ك ب ر (বড় বা মহান হওয়া)"
+    },
+    {
+      "promptBn": "তাকবিরে তাহরিমার অর্থ কী?",
+      "answerBn": "যে তাকবির সালাতের বাইরের কাজ নিষিদ্ধ করে সালাত শুরু করে।"
+    }
+  ]
+}

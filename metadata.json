@@ -1,0 +1,6 @@
+{
+  "name": "Salat Arabic",
+  "description": "Learn the word-by-word Bangla meaning of salat duas and short surahs offline with root analysis, grammar notes, spaced repetition quizzes, and calm progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

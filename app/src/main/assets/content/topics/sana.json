@@ -1,0 +1,179 @@
+{
+  "id": "sana",
+  "titleBn": "সানা (ইস্তিফতাহ)",
+  "titleAr": "دُعَاءُ الِاسْتِفْتَاحِ",
+  "section": "salat",
+  "postureKey": "qiyam",
+  "verificationStatus": "verified_hadith",
+  "sourceName": "সুনান আবু দাউদ ও সহিহ মুসলিম",
+  "sourceRef": "আবু দাউদ ৭৭৫; মুসলিম ৩৯৯",
+  "introBn": "তাকবিরে তাহরিমার পর সূরা ফাতিহা শুরু করার আগে নীরবে আল্লাহর পবিত্রতা ও প্রশংসা ঘোষণার দোয়াকে সানা বলে। এটি আমাদের মনকে সালাতের জন্য শান্ত করে।",
+  "introSource": "সুনান আবু দাউদ ৭৭৫; সহিহ মুসলিম ৩৯৯",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘سُبْحَانَكَ’ ও ‘بِحَمْدِكَ’ উভয়ের শেষে ‘كَ’ আছে—যার অর্থ ‘আপনার’।",
+    "medium": "‘تَبَارَكَ’ ও ‘تَعَالَىٰ’ অতীতকালের ক্রিয়া, তবে এখানে আল্লাহর চিরন্তন বরকত ও উচ্চতা বোঝাতে ব্যবহৃত।",
+    "advanced": "‘لَا إِلَهَ غَيْرُكَ’ বাক্যে ‘لَا’ না-বোধক এবং ‘غَيْرُكَ’ অর্থ ‘আপনি ছাড়া অন্য কেউ’।"
+  },
+  "words": [
+    {
+      "id": "san_01",
+      "orderIndex": 1,
+      "arabic": "سُبْحَانَكَ",
+      "transliterationBn": "সুবহানাকা",
+      "meaningBn": "আপনি পবিত্র",
+      "level": "easy",
+      "root": "س ب ح",
+      "partOfSpeechBn": "বিশেষ্য + সর্বনাম",
+      "grammarBn": "সকল ত্রুটি ও অসম্পূর্ণতা থেকে আপনি সম্পূর্ণ মুক্ত।",
+      "otherQuranExampleAr": "سُبْحَـٰنَكَ لَا عِلْمَ لَنَا",
+      "otherQuranExampleRef": "কুরআন ২:৩২",
+      "otherQuranExampleMeaningBn": "আপনি পবিত্র, আমাদের কোনো জ্ঞান নেই।"
+    },
+    {
+      "id": "san_02",
+      "orderIndex": 2,
+      "arabic": "اللَّهُمَّ",
+      "transliterationBn": "আল্লাহুম্মা",
+      "meaningBn": "হে আল্লাহ",
+      "level": "easy",
+      "root": "أ ل ه",
+      "partOfSpeechBn": "সম্বোধনসূচক বিশেষ্য",
+      "grammarBn": "‘يَا اللَّهُ’ এর পরিবর্তে শেষে ‘مَّ’ যুক্ত করে আন্তরিক আহ্বান।",
+      "otherQuranExampleAr": "قُلِ ٱللَّهُمَّ مَـٰلِكَ ٱلْمُلْكِ",
+      "otherQuranExampleRef": "কুরআন ৩:২৬",
+      "otherQuranExampleMeaningBn": "বলো, হে আল্লাহ, রাজত্বের মালিক!"
+    },
+    {
+      "id": "san_03",
+      "orderIndex": 3,
+      "arabic": "وَبِحَمْدِكَ",
+      "transliterationBn": "ওয়া বিহামদিকা",
+      "meaningBn": "এবং আপনার প্রশংসাসহ",
+      "level": "easy",
+      "root": "ح م د",
+      "partOfSpeechBn": "অব্যয় + বিশেষ্য + সর্বনাম",
+      "grammarBn": "‘وَ’ = এবং, ‘بِ’ = সহ, ‘حَمْد’ = প্রশংসা, ‘كَ’ = আপনার।",
+      "otherQuranExampleAr": "فَسَبِّحْ بِحَمْدِ رَبِّكَ",
+      "otherQuranExampleRef": "কুরআন ১১০:৩",
+      "otherQuranExampleMeaningBn": "অতএব তোমার রবের প্রশংসাসহ পবিত্রতা ঘোষণা করো।"
+    },
+    {
+      "id": "san_04",
+      "orderIndex": 4,
+      "arabic": "وَتَبَارَكَ",
+      "transliterationBn": "ওয়া তাবারাকা",
+      "meaningBn": "এবং বরকতময় হয়েছে",
+      "level": "medium",
+      "root": "ب ر ك",
+      "partOfSpeechBn": "ষষ্ঠ ফর্ম ক্রিয়া",
+      "grammarBn": "যার মধ্যে অশেষ কল্যাণ ও স্থায়ী বরকত রয়েছে।",
+      "otherQuranExampleAr": "تَبَارَكَ ٱلَّذِى بِيَدِهِ ٱلْمُلْكُ",
+      "otherQuranExampleRef": "কুরআন ৬৭:১",
+      "otherQuranExampleMeaningBn": "বরকতময় তিনি, যাঁর হাতে সকল কর্তৃত্ব।"
+    },
+    {
+      "id": "san_05",
+      "orderIndex": 5,
+      "arabic": "اسْمُكَ",
+      "transliterationBn": "ইসমুকা",
+      "meaningBn": "আপনার নাম",
+      "level": "medium",
+      "root": "س م و",
+      "partOfSpeechBn": "বিশেষ্য + সর্বনাম",
+      "grammarBn": "‘اسْم’ (নাম) + ‘كَ’ (আপনার)।",
+      "otherQuranExampleAr": "ٱذْكُرِ ٱسْمَ رَبِّكَ",
+      "otherQuranExampleRef": "কুরআন ৭৩:৮",
+      "otherQuranExampleMeaningBn": "তোমার রবের নাম স্মরণ করো।"
+    },
+    {
+      "id": "san_06",
+      "orderIndex": 6,
+      "arabic": "وَتَعَالَى",
+      "transliterationBn": "ওয়া তা‘আলা",
+      "meaningBn": "এবং সুউচ্চ",
+      "level": "medium",
+      "root": "ع ل و",
+      "partOfSpeechBn": "ষষ্ঠ ফর্ম ক্রিয়া",
+      "grammarBn": "মর্যাদা ও মহত্ত্বে সবকিছুর ঊর্ধ্বে।",
+      "otherQuranExampleAr": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ",
+      "otherQuranExampleRef": "কুরআন ২০:১১৪",
+      "otherQuranExampleMeaningBn": "সুতরাং আল্লাহ সুউচ্চ, সত্যিকারের অধিপতি।"
+    },
+    {
+      "id": "san_07",
+      "orderIndex": 7,
+      "arabic": "جَدُّكَ",
+      "transliterationBn": "জাদ্দুকা",
+      "meaningBn": "আপনার মর্যাদা/মহিমা",
+      "level": "advanced",
+      "root": "ج د د",
+      "partOfSpeechBn": "বিশেষ্য + সর্বনাম",
+      "grammarBn": "এখানে ‘جَدّ’ অর্থ দাদা নয়; বরং ‘মহত্ত্ব ও গৌরব’।",
+      "otherQuranExampleAr": "تَعَـٰلَىٰ جَدُّ رَبِّنَا",
+      "otherQuranExampleRef": "কুরআন ৭২:৩",
+      "otherQuranExampleMeaningBn": "আমাদের রবের মর্যাদা সুউচ্চ।"
+    },
+    {
+      "id": "san_08",
+      "orderIndex": 8,
+      "arabic": "إِلَهَ",
+      "transliterationBn": "ইলাহা",
+      "meaningBn": "উপাস্য",
+      "level": "advanced",
+      "root": "أ ل ه",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "‘لَا’ এর কারণে যবর এসেছে—কোনো সত্য উপাস্য নেই।",
+      "otherQuranExampleAr": "فَٱعْلَمْ أَنَّهُۥ لَا إِلَـٰهَ إِلَّا ٱللَّهُ",
+      "otherQuranExampleRef": "কুরআন ৪৭:১৯",
+      "otherQuranExampleMeaningBn": "জেনে রাখো, আল্লাহ ছাড়া কোনো উপাস্য নেই।"
+    },
+    {
+      "id": "san_09",
+      "orderIndex": 9,
+      "arabic": "غَيْرُكَ",
+      "transliterationBn": "গাইরুকা",
+      "meaningBn": "আপনি ছাড়া অন্য কেউ",
+      "level": "advanced",
+      "root": "غ ي ر",
+      "partOfSpeechBn": "বিশেষ্য + সর্বনাম",
+      "grammarBn": "‘غَيْر’ অর্থ ‘ভিন্ন/ছাড়া’, সাথে ‘كَ’ (আপনি)।",
+      "otherQuranExampleAr": "مِنْ إِلَـٰهٍ غَيْرُهُۥ",
+      "otherQuranExampleRef": "কুরআন ৭:৫৯",
+      "otherQuranExampleMeaningBn": "তিনি ছাড়া তোমাদের কোনো উপাস্য নেই।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلَا إِلَهَ غَيْرُكَ",
+      "meaningBn": "হে আল্লাহ! আপনি পবিত্র ও আপনার প্রশংসাসহ; আপনার নাম বরকতময়, আপনার মর্যাদা সুউচ্চ এবং আপনি ছাড়া কোনো সত্য উপাস্য নেই।",
+      "sourceRef": "সুনান আবু দাউদ ৭৭৫",
+      "wordIds": ["san_01", "san_02", "san_03", "san_04", "san_05", "san_06", "san_07", "san_08", "san_09"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "উমার (রা.)-এর পাঠ",
+    "arabic": "সুবহানাকা আল্লাহুম্মা… (জোরে পাঠ)",
+    "meaningBn": "সহিহ মুসলিম ৩৯৯-এ বর্ণিত আছে যে উমার (রা.) মানুষকে শেখানোর উদ্দেশ্যে মাঝেমধ্যে এই সানা জোরে পাঠ করতেন।",
+    "source": "সহিহ মুসলিম ৩৯৯",
+    "verificationStatus": "verified_hadith"
+  },
+  "story": {
+    "titleBn": "শেখানোর জন্য উঁচু স্বরে পাঠ",
+    "bodyBn": "মানুষ যেন সালাতের শুরুতে আল্লাহর প্রশংসা করতে শিখে, সেজন্য খলিফা উমার ইবনুল খাত্তাব (রা.) কখনো কখনো ‘সুবহানাকা আল্লাহুম্মা…’ উঁচু স্বরে পড়তেন। আজও আমরা একইভাবে নীরবে এই বাক্যগুলো বুঝে পড়লে মন প্রশান্ত হয়।",
+    "source": "সহিহ মুসলিম ৩৯৯",
+    "verificationStatus": "verified_hadith"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "সানার ‘جَدُّكَ’ অর্থ কী?",
+      "answerBn": "আপনার মহত্ত্ব বা মর্যাদা (এখানে ‘দাদা’ নয়)।"
+    },
+    {
+      "promptBn": "‘তাবারাকা’ কোন মূল অক্ষর থেকে এসেছে?",
+      "answerBn": "ب ر ك (বরকত বা কল্যাণ)"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "duas_before_salam",
+  "titleBn": "সালাম ফেরানোর আগের দোয়া",
+  "titleAr": "الأَدْعِيَةُ قَبْلَ السَّلَامِ",
+  "section": "salat",
+  "postureKey": "jalsa",
+  "verificationStatus": "needs_verification",
+  "sourceName": "সহিহ বুখারি ও মুসলিম",
+  "sourceRef": "বুখারি ৮৩৪; মুসলিম ৫৮৮",
+  "introBn": "দরূদ পাঠের পর সালাম ফেরানোর আগে নবিজি (সা.) ক্ষমা, নিরাপত্তা ও পথনির্দেশের দোয়া শিখিয়েছেন। পূর্ণ আরবি পাঠগুলো মূল হাদিস গ্রন্থ থেকে যাচাইয়ের পর যুক্ত করা হবে।",
+  "introSource": "সহিহ বুখারি ৮৩৪; মুসলিম ৫৮৮ — যাচাই প্রতীক্ষিত",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘مِنْ’ (থেকে) ও ‘لَا’ (না) অব্যয়গুলো আশ্রয় প্রার্থনার দোয়ায় বারবার আসে।",
+    "medium": "‘ظَلَمْتُ’ অতীতকালের ক্রিয়া—শেষে ‘تُ’ থাকায় ‘আমি করেছি’ বোঝায়।",
+    "advanced": "‘فَاغْفِرْ’ ও ‘وَارْحَمْنِي’ দুটিই বিনীত প্রার্থনাসূচক আদেশ ক্রিয়া।"
+  },
+  "words": [
+    {
+      "id": "dbs_01",
+      "orderIndex": 1,
+      "arabic": "ظَلَمْتُ",
+      "transliterationBn": "জালামতু",
+      "meaningBn": "আমি অন্যায়/জুলুম করেছি",
+      "level": "medium",
+      "root": "ظ ل م",
+      "partOfSpeechBn": "অতীত ক্রিয়া",
+      "grammarBn": "নিজের ভুল বিনয়ের সাথে স্বীকার করা।",
+      "otherQuranExampleAr": "رَبَّنَا ظَلَمْنَا أَنفُسَنَا",
+      "otherQuranExampleRef": "কুরআন ৭:২৩",
+      "otherQuranExampleMeaningBn": "হে আমাদের রব, আমরা নিজেদের ওপর জুলুম করেছি।"
+    },
+    {
+      "id": "dbs_02",
+      "orderIndex": 2,
+      "arabic": "الْغَفُورُ",
+      "transliterationBn": "আল-গাফুরু",
+      "meaningBn": "অতি ক্ষমাশীল",
+      "level": "easy",
+      "root": "غ ف ر",
+      "partOfSpeechBn": "বিশেষণ",
+      "grammarBn": "যিনি বারবার ও পূর্ণভাবে ক্ষমা করেন।",
+      "otherQuranExampleAr": "إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+      "otherQuranExampleRef": "কুরআন ২:১৭৩",
+      "otherQuranExampleMeaningBn": "নিশ্চয় আল্লাহ ক্ষমাশীল, অসীম দয়ালু।"
+    },
+    {
+      "id": "dbs_03",
+      "orderIndex": 3,
+      "arabic": "ارْحَمْنِي",
+      "transliterationBn": "ইরহামনি",
+      "meaningBn": "আমাকে দয়া করুন",
+      "level": "easy",
+      "root": "ر ح م",
+      "partOfSpeechBn": "প্রার্থনাসূচক ক্রিয়া + সর্বনাম",
+      "grammarBn": "শেষে ‘نِي’ অর্থ ‘আমাকে’।",
+      "otherQuranExampleAr": "رَبِّ ٱغْفِرْ وَٱرْحَمْ",
+      "otherQuranExampleRef": "কুরআন ২৩:১১৮",
+      "otherQuranExampleMeaningBn": "হে আমার রব, ক্ষমা করুন ও দয়া করুন।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "رَبَّنَا ظَلَمْنَا أَنفُسَنَا",
+      "meaningBn": "হে আমাদের রব, আমরা নিজেদের ওপর অন্যায় করেছি। (সালামের আগের পূর্ণ হাদিস-দোয়া যাচাই প্রতীক্ষিত।)",
+      "sourceRef": "কুরআন ৭:২৩ (তানজিল) — সংশ্লিষ্ট হাদিস যাচাই প্রতীক্ষিত",
+      "wordIds": ["dbs_01"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "পূর্ণ হাদিস পাঠ যাচাই বাকি",
+    "arabic": "—",
+    "meaningBn": "বুখারি ৮৩৪ ও মুসলিম ৫৮৮-এর পূর্ণ আরবি পাঠ যাচাইকৃত উৎস থেকে যুক্ত করা হবে।",
+    "source": "যাচাই প্রতীক্ষিত",
+    "verificationStatus": "needs_verification"
+  },
+  "story": {
+    "titleBn": "সালামের আগে আন্তরিক মুনাজাত",
+    "bodyBn": "সহিহ বুখারি ৮৩৪ অনুযায়ী আবু বকর (রা.) নবিজি (সা.)-এর কাছে সালাতে পড়ার জন্য একটি দোয়া জানতে চাইলে তিনি ক্ষমা ও রহমতের দোয়া শিখিয়েছিলেন।",
+    "source": "সহিহ বুখারি ৮৩৪ — যাচাই প্রতীক্ষিত",
+    "verificationStatus": "needs_verification"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "‘ইরহামনি’ শব্দের শেষে ‘নِي’ অর্থ কী?",
+      "answerBn": "আমাকে।"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "salam_qunut",
+  "titleBn": "সালাম ও দোয়া কুনুত",
+  "titleAr": "السَّلَامُ وَالقُنُوتُ",
+  "section": "salat",
+  "postureKey": "jalsa",
+  "verificationStatus": "needs_verification",
+  "sourceName": "সহিহ মুসলিম ও আবু দাউদ",
+  "sourceRef": "মুসলিম ৫৮২; আবু দাউদ ১৪২৫",
+  "introBn": "ডানে ও বামে সালাম ফিরিয়ে সালাত শেষ করা হয়। আর বিতর সালাতে বিনয় ও আনুগত্য প্রকাশ করে দোয়া কুনুত পড়া হয়। কুনুতের পূর্ণ আরবি পাঠটি যাচাইকৃত উৎস থেকে যুক্ত করার জন্য চিহ্নিত।",
+  "introSource": "সহিহ মুসলিম ৫৮২; সুনান আবু দাউদ ১৪২৫ — যাচাই প্রতীক্ষিত",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘عَلَيْكُمْ’ অর্থ ‘তোমাদের ওপর’—একই সালাম ফেরেশতা ও মুসল্লিদের উদ্দেশ্যে দেওয়া হয়।",
+    "medium": "‘وَرَحْمَةُ اللَّهِ’ মানে ‘এবং আল্লাহর রহমত’।",
+    "advanced": "‘قُنُوت’ শব্দটির মূল ‘ق ن ت’—অর্থ দীর্ঘ বিনয়, নম্রতা ও আনুগত্য।"
+  },
+  "words": [
+    {
+      "id": "sal_01",
+      "orderIndex": 1,
+      "arabic": "عَلَيْكُمْ",
+      "transliterationBn": "আলাইকুম",
+      "meaningBn": "তোমাদের ওপর",
+      "level": "easy",
+      "root": "—",
+      "partOfSpeechBn": "অব্যয় + সর্বনাম",
+      "grammarBn": "‘عَلَى’ (ওপর) + ‘كُمْ’ (তোমাদের)।",
+      "otherQuranExampleAr": "سَلَـٰمٌ عَلَيْكُمْ بِمَا صَبَرْتُمْ",
+      "otherQuranExampleRef": "কুরআন ১৩:২৪",
+      "otherQuranExampleMeaningBn": "তোমাদের ওপর শান্তি, কারণ তোমরা ধৈর্য ধরেছ।"
+    },
+    {
+      "id": "sal_02",
+      "orderIndex": 2,
+      "arabic": "وَرَحْمَةُ",
+      "transliterationBn": "ওয়া রাহমাতু",
+      "meaningBn": "এবং রহমত/দয়া",
+      "level": "easy",
+      "root": "ر ح م",
+      "partOfSpeechBn": "অব্যয় + বিশেষ্য",
+      "grammarBn": "আল্লাহর বিশেষ অনুগ্রহ ও ভালোবাসা।",
+      "otherQuranExampleAr": "وَرَحْمَتِى وَسِعَتْ كُلَّ شَىْءٍ",
+      "otherQuranExampleRef": "কুরআন ৭:১৫৬",
+      "otherQuranExampleMeaningBn": "আমার রহমত সবকিছুকে ঘিরে রেখেছে।"
+    },
+    {
+      "id": "sal_03",
+      "orderIndex": 3,
+      "arabic": "قُنُوتٌ",
+      "transliterationBn": "কুনুতুন",
+      "meaningBn": "বিনয় ও আনুগত্য",
+      "level": "advanced",
+      "root": "ق ن ت",
+      "partOfSpeechBn": "বিশেষ্য (মাসদার)",
+      "grammarBn": "আল্লাহর সামনে একনিষ্ঠভাবে দাঁড়ানো ও দোয়া করা।",
+      "otherQuranExampleAr": "وَقُومُوا۟ لِلَّهِ قَـٰنِتِينَ",
+      "otherQuranExampleRef": "কুরআন ২:২৩৮",
+      "otherQuranExampleMeaningBn": "আল্লাহর জন্য বিনীত হয়ে দাঁড়াও।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+      "meaningBn": "তোমাদের ওপর শান্তি ও আল্লাহর রহমত বর্ষিত হোক।",
+      "sourceRef": "সহিহ মুসলিম ৫৮২",
+      "wordIds": ["sal_01", "sal_02"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "দোয়া কুনুতের পূর্ণ পাঠ",
+    "arabic": "—",
+    "meaningBn": "বিতরের দোয়া কুনুতের পূর্ণ যাচাইকৃত আরবি পাঠ অনুমোদিত হাদিস গ্রন্থ থেকে যুক্ত করা হবে।",
+    "source": "সুনান আবু দাউদ ১৪২৫ — যাচাই প্রতীক্ষিত",
+    "verificationStatus": "needs_verification"
+  },
+  "story": {
+    "titleBn": "শান্তির সম্ভাষণে সালাত সমাপ্তি",
+    "bodyBn": "তাকবিরে তাহরিমা দিয়ে যে সালাত শুরু হয়েছিল, তা শেষ হয় ‘শান্তি ও আল্লাহর রহমত’ কামনা করে। এটি শেখায় যে একজন মুসল্লি সালাত থেকে বের হয়ে সমাজেও শান্তি ছড়িয়ে দেয়।",
+    "source": "সুনান আবু দাউদ ৬১; সহিহ মুসলিম ৫৮২",
+    "verificationStatus": "verified_hadith"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "‘কুনুত’ শব্দের অর্থ কী?",
+      "answerBn": "বিনয়, নম্রতা ও একনিষ্ঠ আনুগত্য।"
+    }
+  ]
+}

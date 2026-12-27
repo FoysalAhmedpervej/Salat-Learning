@@ -1,0 +1,248 @@
+name: Android CI & Release
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - 'v*.*.*'
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+
+jobs:
+  build:
+    name: Test, Lint & Build Debug APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Verify Gradle wrapper files
+        run: |
+          missing=0
+          for f in gradlew gradle/wrapper/gradle-wrapper.jar gradle/wrapper/gradle-wrapper.properties; do
+            if [ ! -f "$f" ]; then
+              echo "::error::Missing required Gradle wrapper file: $f"
+              missing=1
+            fi
+          done
+          if [ "$missing" -ne 0 ]; then
+            echo "::error::Commit gradlew, gradle/wrapper/gradle-wrapper.jar, and gradle/wrapper/gradle-wrapper.properties before running CI."
+            exit 1
+          fi
+
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
+      - name: Set up Temurin JDK 21
+        uses: actions/setup-java@v6
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Set up Gradle (with caching)
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: Ensure debug keystore exists for debugConfig
+        run: |
+          if [ ! -f "debug.keystore" ]; then
+            echo "Generating ephemeral debug.keystore for CI debug signing..."
+            keytool -genkeypair -v \
+              -keystore debug.keystore \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US" \
+              >/dev/null 2>&1
+            echo "CREATED_DEBUG_KEYSTORE=true" >> "$GITHUB_ENV"
+          fi
+
+      - name: Run unit tests
+        run: ./gradlew :app:testDebugUnitTest --stacktrace
+
+      - name: Run Android Lint
+        run: ./gradlew :app:lintDebug --stacktrace
+
+      - name: Build Debug APK
+        run: ./gradlew :app:assembleDebug --stacktrace
+
+      - name: Clean up ephemeral debug keystore
+        if: always() && env.CREATED_DEBUG_KEYSTORE == 'true'
+        run: rm -f debug.keystore
+
+      - name: Upload unit test reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: unit-test-reports
+          path: |
+            app/build/reports/tests/testDebugUnitTest/
+            app/build/test-results/testDebugUnitTest/
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Upload lint reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: lint-reports
+          path: |
+            app/build/reports/lint-results-debug.html
+            app/build/reports/lint-results-debug.xml
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Upload Debug APK
+        if: success()
+        uses: actions/upload-artifact@v7
+        with:
+          name: salat-arabic-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 14
+
+  release:
+    name: Build Signed Release APK & Publish
+    needs: build
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Verify Gradle wrapper files
+        run: |
+          missing=0
+          for f in gradlew gradle/wrapper/gradle-wrapper.jar gradle/wrapper/gradle-wrapper.properties; do
+            if [ ! -f "$f" ]; then
+              echo "::error::Missing required Gradle wrapper file: $f"
+              missing=1
+            fi
+          done
+          if [ "$missing" -ne 0 ]; then
+            echo "::error::Commit gradlew, gradle/wrapper/gradle-wrapper.jar, and gradle/wrapper/gradle-wrapper.properties before running release."
+            exit 1
+          fi
+
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
+      - name: Validate required signing secrets
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          missing=0
+          for secret_name in KEYSTORE_BASE64 KEYSTORE_PASSWORD KEY_ALIAS KEY_PASSWORD; do
+            if [ -z "${!secret_name}" ]; then
+              echo "::error::Missing required GitHub secret: $secret_name"
+              missing=1
+            fi
+          done
+          if [ "$missing" -ne 0 ]; then
+            echo "::error::Add all required signing secrets under Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+
+      - name: Set up Temurin JDK 21
+        uses: actions/setup-java@v6
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Set up Gradle (with caching)
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: Decode release keystore and verify alias
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          set +x
+          KEYSTORE_FILE="${RUNNER_TEMP}/release.keystore"
+          printf '%s' "$KEYSTORE_BASE64" | tr -d '\n\r ' | base64 --decode > "$KEYSTORE_FILE"
+          chmod 600 "$KEYSTORE_FILE"
+
+          if ! keytool -list -keystore "$KEYSTORE_FILE" -alias "$KEY_ALIAS" -storepass:env KEYSTORE_PASSWORD >/dev/null 2>&1; then
+            echo "::error::Failed to open decoded keystore or alias KEY_ALIAS was not found."
+            rm -f "$KEYSTORE_FILE"
+            exit 1
+          fi
+
+          if grep -q 'keyAlias = "upload"' app/build.gradle.kts && [ "$KEY_ALIAS" != "upload" ]; then
+            echo "::error::app/build.gradle.kts currently hardcodes keyAlias = \"upload\". Either update release signingConfigs to read System.getenv(\"KEY_ALIAS\") or recreate the keystore with alias \"upload\"."
+            rm -f "$KEYSTORE_FILE"
+            exit 1
+          fi
+
+          echo "KEYSTORE_PATH=$KEYSTORE_FILE" >> "$GITHUB_ENV"
+
+      - name: Build signed Release APK
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          STORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: ./gradlew :app:assembleRelease --stacktrace
+
+      - name: Prepare versioned Release APK
+        run: |
+          set -euo pipefail
+          apk_path="$(find app/build/outputs/apk/release -maxdepth 1 -type f -name '*.apk' ! -name '*unsigned*' | head -n 1)"
+          if [ -z "$apk_path" ]; then
+            echo "::error::No signed release APK found in app/build/outputs/apk/release/."
+            exit 1
+          fi
+          mkdir -p release-dist
+          dest="release-dist/salat-arabic-${GITHUB_REF_NAME}-release.apk"
+          cp "$apk_path" "$dest"
+          echo "RELEASE_APK_PATH=$dest" >> "$GITHUB_ENV"
+
+      - name: Delete decoded keystore
+        if: always()
+        run: |
+          if [ -n "${KEYSTORE_PATH:-}" ] && [ -f "$KEYSTORE_PATH" ]; then
+            if command -v shred >/dev/null 2>&1; then
+              shred -u "$KEYSTORE_PATH"
+            else
+              rm -f "$KEYSTORE_PATH"
+            fi
+          fi
+          rm -f "${RUNNER_TEMP}/release.keystore"
+
+      - name: Upload release lint/test reports on failure
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: release-failure-reports
+          path: |
+            app/build/reports/
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Create GitHub Release and attach APK
+        uses: softprops/action-gh-release@v3
+        with:
+          name: "Salat Arabic ${{ github.ref_name }}"
+          files: ${{ env.RELEASE_APK_PATH }}
+          generate_release_notes: true
+          fail_on_unmatched_files: true

@@ -1,0 +1,116 @@
+{
+  "id": "sujud_sitting",
+  "titleBn": "সিজদা ও দুই সিজদার মাঝের বসা",
+  "titleAr": "السُّجُودُ وَالجَلْسَةُ",
+  "section": "salat",
+  "postureKey": "sujud",
+  "verificationStatus": "verified_hadith",
+  "sourceName": "সহিহ মুসলিম ও আবু দাউদ",
+  "sourceRef": "মুসলিম ৭৭২, ৪৮২; আবু দাউদ ৮৫০",
+  "introBn": "সিজদায় বান্দা তার সবচেয়ে মর্যাদাপূর্ণ অংশ—কপাল—মাটিতে রাখে এবং বলে ‘সুবহানা রাব্বিয়াল আ‘লা’। এ সময় বান্দা আল্লাহর সবচেয়ে নিকটবর্তী থাকে। দুই সিজদার মাঝে বসে ক্ষমা প্রার্থনা করা হয়—‘রাব্বিগফির লি’।",
+  "introSource": "সহিহ মুসলিম ৪৮২; সুনান আবু দাউদ ৮৫০",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘لِي’ মানে ‘আমাকে / আমার জন্য’। ‘رَبِّ اغْفِرْ لِي’—ছোট কিন্তু অত্যন্ত গভীর দোয়া।",
+    "medium": "‘الْأَعْلَى’ হলো ‘ع ل و’ মূল থেকে গঠিত তুলনামূলক বিশেষণ—‘সর্বোচ্চ ও সুউচ্চ’।",
+    "advanced": "‘اغْفِرْ’ একটি প্রার্থনাসূচক আদেশ ক্রিয়া (আমর); অর্থ—‘ক্ষমা করে দিন’।"
+  },
+  "words": [
+    {
+      "id": "suj_01",
+      "orderIndex": 1,
+      "arabic": "الْأَعْلَى",
+      "transliterationBn": "আল-আ‘লা",
+      "meaningBn": "সর্বোচ্চ / সুউচ্চ",
+      "level": "easy",
+      "root": "ع ل و",
+      "partOfSpeechBn": "তুলনামূলক বিশেষণ",
+      "grammarBn": "নিচে মাথা নত করে সর্বোচ্চ রবকে স্মরণ করা।",
+      "otherQuranExampleAr": "سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَىٰ",
+      "otherQuranExampleRef": "কুরআন ৮৭:১",
+      "otherQuranExampleMeaningBn": "তোমার সর্বোচ্চ রবের নামের পবিত্রতা ঘোষণা করো।"
+    },
+    {
+      "id": "suj_02",
+      "orderIndex": 2,
+      "arabic": "لِي",
+      "transliterationBn": "লি",
+      "meaningBn": "আমাকে / আমার জন্য",
+      "level": "easy",
+      "root": "—",
+      "partOfSpeechBn": "অব্যয় + সর্বনাম",
+      "grammarBn": "‘لِ’ (জন্য) + ‘ي’ (আমার)।",
+      "otherQuranExampleAr": "رَبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ",
+      "otherQuranExampleRef": "কুরআন ৭১:২৮",
+      "otherQuranExampleMeaningBn": "হে আমার রব, আমাকে ও আমার পিতামাতাকে ক্ষমা করুন।"
+    },
+    {
+      "id": "suj_03",
+      "orderIndex": 3,
+      "arabic": "اغْفِرْ",
+      "transliterationBn": "ইগফির",
+      "meaningBn": "ক্ষমা করে দিন",
+      "level": "medium",
+      "root": "غ ف ر",
+      "partOfSpeechBn": "প্রার্থনাসূচক ক্রিয়া",
+      "grammarBn": "মূল ‘غ ف ر’ অর্থ ঢেকে দেওয়া বা মার্জনা করা।",
+      "otherQuranExampleAr": "رَبِّ ٱغْفِرْ وَٱرْحَمْ",
+      "otherQuranExampleRef": "কুরআন ২৩:১১৮",
+      "otherQuranExampleMeaningBn": "হে আমার রব, ক্ষমা করুন ও দয়া করুন।"
+    },
+    {
+      "id": "suj_04",
+      "orderIndex": 4,
+      "arabic": "جَلْسَةٌ",
+      "transliterationBn": "জালসাতুন",
+      "meaningBn": "বসা / বৈঠক",
+      "level": "advanced",
+      "root": "ج ل س",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "দুই সিজদার মাঝখানে স্থির হয়ে বসার অবস্থান।",
+      "otherQuranExampleAr": "إِذَا قِيلَ لَكُمْ تَفَسَّحُوا۟ فِى ٱلْمَجَـٰلِسِ",
+      "otherQuranExampleRef": "কুরআন ৫৮:১১",
+      "otherQuranExampleMeaningBn": "যখন তোমাদের বসবার জায়গা প্রশস্ত করতে বলা হয়।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+      "meaningBn": "আমার সর্বোচ্চ রব সকল ত্রুটি থেকে পবিত্র।",
+      "sourceRef": "সহিহ মুসলিম ৭৭২",
+      "wordIds": ["suj_01"]
+    },
+    {
+      "index": 2,
+      "arabic": "رَبِّ اغْفِرْ لِي",
+      "meaningBn": "হে আমার রব, আমাকে ক্ষমা করে দিন।",
+      "sourceRef": "সুনান আবু দাউদ ৮৫০",
+      "wordIds": ["suj_03", "suj_02"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "সিজদায় ক্ষমার দোয়া",
+    "arabic": "رَبِّ اغْفِرْ لِي ذَنْبِي كُلَّهُ",
+    "meaningBn": "হে আমার রব, আমার সমস্ত গুনাহ ক্ষমা করুন।",
+    "source": "সহিহ মুসলিম ৪৮৩",
+    "verificationStatus": "verified_hadith"
+  },
+  "story": {
+    "titleBn": "রবের সবচেয়ে কাছাকাছি মুহূর্ত",
+    "bodyBn": "সহিহ মুসলিম ৪৮২-এ নবিজি (সা.) বলেছেন, ‘বান্দা তার রবের সবচেয়ে নিকটবর্তী হয় যখন সে সিজদায় থাকে; সুতরাং সেখানে বেশি বেশি দোয়া করো।’ আমরা যখন নিচে নত হই, তখন ‘আল-আ‘লা’ (সর্বোচ্চ) বলে হৃদয়কে বিনয়ী করি।",
+    "source": "সহিহ মুসলিম ৪৮২",
+    "verificationStatus": "verified_hadith"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "রুকু ও সিজদার তাসবিহে পার্থক্য কী?",
+      "answerBn": "রুকুতে ‘আল-আজিম’ (সুমহান), সিজদায় ‘আল-আ‘লা’ (সর্বোচ্চ)।"
+    },
+    {
+      "promptBn": "‘اغْفِرْ’ শব্দের মূল অক্ষর কী?",
+      "answerBn": "غ ف ر (ঢেকে দেওয়া / ক্ষমা করা)"
+    }
+  ]
+}

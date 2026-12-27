@@ -1,0 +1,379 @@
+{
+  "id": "surah_fatiha",
+  "titleBn": "সূরা আল-ফাতিহা",
+  "titleAr": "سُورَةُ الْفَاتِحَةِ",
+  "section": "surah",
+  "postureKey": "qiyam",
+  "verificationStatus": "verified_tanzil",
+  "sourceName": "তানজিল কুরআন (উসমানি)",
+  "sourceRef": "সূরা ১, আয়াত ১–৭",
+  "introBn": "সূরা আল-ফাতিহা সালাতের প্রতিটি রাকাতে পাঠ করা হয়। এটি বান্দা ও আল্লাহর মধ্যকার সরাসরি কথোপকথন—প্রথমে প্রশংসা, এরপর ইবাদতের স্বীকারোক্তি এবং শেষে সঠিক পথের দোয়া।",
+  "introSource": "সহিহ বুখারি ৭৫৬; সহিহ মুসলিম ৩৯৫",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন তিলাওয়াত যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "সহজ শব্দগুলোতে সাধারণত বিশেষ্য (ইসম) ও সম্পর্কসূচক অব্যয় (হারফ) রয়েছে। যেমন ‘لِ’ মানে ‘জন্য’, তাই ‘لِلَّهِ’ = আল্লাহর জন্য।",
+    "medium": "‘الـ’ যুক্ত হলে শব্দটি নির্দিষ্ট হয়—যেমন ‘الْحَمْدُ’ মানে ‘সব প্রশংসা’। ‘إِيَّاكَ’ সর্বনামটি ক্রিয়ার আগে এসে কেবল আপনাকেই অর্থের জোর দেয়।",
+    "advanced": "‘نَعْبُدُ’ ও ‘نَسْتَعِينُ’ শুরু হয়েছে ‘نَ’ দিয়ে, যা ‘আমরা’ বোঝায়। তাই সালাতে একা থাকলেও আমরা সবার পক্ষ থেকে আল্লাহর কাছে পথ চাই।"
+  },
+  "words": [
+    {
+      "id": "fat_01",
+      "orderIndex": 1,
+      "arabic": "بِسْمِ",
+      "transliterationBn": "বিসমি",
+      "meaningBn": "নামে",
+      "level": "easy",
+      "root": "س م و",
+      "partOfSpeechBn": "অব্যয় + বিশেষ্য",
+      "grammarBn": "‘بِ’ অর্থ দিয়ে/সহ এবং ‘اسْم’ অর্থ নাম; একসাথে ‘নামে’।",
+      "otherQuranExampleAr": "سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَىٰ",
+      "otherQuranExampleRef": "কুরআন ৮৭:১",
+      "otherQuranExampleMeaningBn": "তোমার সুমহান রবের নামের পবিত্রতা ঘোষণা করো।"
+    },
+    {
+      "id": "fat_02",
+      "orderIndex": 2,
+      "arabic": "ٱللَّهِ",
+      "transliterationBn": "আল্লাহি",
+      "meaningBn": "আল্লাহর",
+      "level": "easy",
+      "root": "أ ل ه",
+      "partOfSpeechBn": "নামবাচক বিশেষ্য",
+      "grammarBn": "‘মুদাফ ইলাইহি’ হওয়ায় শেষ অক্ষরে যের (কাসরা) হয়েছে।",
+      "otherQuranExampleAr": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "otherQuranExampleRef": "কুরআন ১১২:১",
+      "otherQuranExampleMeaningBn": "বলো, তিনি আল্লাহ একক।"
+    },
+    {
+      "id": "fat_03",
+      "orderIndex": 3,
+      "arabic": "ٱلرَّحْمَـٰنِ",
+      "transliterationBn": "আর-রাহমানি",
+      "meaningBn": "পরম করুণাময়",
+      "level": "easy",
+      "root": "ر ح م",
+      "partOfSpeechBn": "বিশেষণ (সিফাত)",
+      "grammarBn": "‘فَعْلَان’ ওজনে গভীর ও ব্যাপক দয়া বোঝায়; সবার প্রতি দয়ালু।",
+      "otherQuranExampleAr": "ٱلرَّحْمَـٰنُ عَلَّمَ ٱلْقُرْءَانَ",
+      "otherQuranExampleRef": "কুরআন ৫৫:১–২",
+      "otherQuranExampleMeaningBn": "পরম করুণাময় কুরআন শিক্ষা দিয়েছেন।"
+    },
+    {
+      "id": "fat_04",
+      "orderIndex": 4,
+      "arabic": "ٱلرَّحِيمِ",
+      "transliterationBn": "আর-রাহিমি",
+      "meaningBn": "অসীম দয়ালু",
+      "level": "easy",
+      "root": "ر ح م",
+      "partOfSpeechBn": "বিশেষণ (সিফাত)",
+      "grammarBn": "‘فَعِيل’ ওজনে স্থায়ী ও অবিরাম দয়া বোঝায়।",
+      "otherQuranExampleAr": "إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+      "otherQuranExampleRef": "কুরআন ২:১৭৩",
+      "otherQuranExampleMeaningBn": "নিশ্চয় আল্লাহ ক্ষমাশীল, অসীম দয়ালু।"
+    },
+    {
+      "id": "fat_05",
+      "orderIndex": 5,
+      "arabic": "ٱلْحَمْدُ",
+      "transliterationBn": "আল-হামদু",
+      "meaningBn": "সব প্রশংসা",
+      "level": "easy",
+      "root": "ح م د",
+      "partOfSpeechBn": "বিশেষ্য (ইসম)",
+      "grammarBn": "‘الـ’ এখানে সামগ্রিকতা বোঝায়—ভালোবাসা ও সম্মানের সাথে সকল প্রশংসা।",
+      "otherQuranExampleAr": "فَقُلِ ٱلْحَمْدُ لِلَّهِ",
+      "otherQuranExampleRef": "কুরআন ২৩:২৮",
+      "otherQuranExampleMeaningBn": "তবে বলো, সকল প্রশংসা আল্লাহর জন্য।"
+    },
+    {
+      "id": "fat_06",
+      "orderIndex": 6,
+      "arabic": "لِلَّهِ",
+      "transliterationBn": "লিল্লাহি",
+      "meaningBn": "আল্লাহর জন্য",
+      "level": "easy",
+      "root": "أ ل ه",
+      "partOfSpeechBn": "অব্যয় + বিশেষ্য",
+      "grammarBn": "মালিকানা বা অধিকারসূচক ‘لِ’ (জন্য) যুক্ত হয়েছে।",
+      "otherQuranExampleAr": "لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ",
+      "otherQuranExampleRef": "কুরআন ২:২৮৪",
+      "otherQuranExampleMeaningBn": "আসমানসমূহে যা আছে তা আল্লাহরই।"
+    },
+    {
+      "id": "fat_07",
+      "orderIndex": 7,
+      "arabic": "رَبِّ",
+      "transliterationBn": "রাব্বি",
+      "meaningBn": "প্রতিপালক / রব",
+      "level": "easy",
+      "root": "ر ب ب",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "যিনি লালন-পালন করেন, গড়ে তোলেন ও মালিক—এটি ‘মুদাফ’।",
+      "otherQuranExampleAr": "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+      "otherQuranExampleRef": "কুরআন ১১৪:১",
+      "otherQuranExampleMeaningBn": "বলো, আমি আশ্রয় চাই মানুষের রবের কাছে।"
+    },
+    {
+      "id": "fat_08",
+      "orderIndex": 8,
+      "arabic": "ٱلْعَٰلَمِينَ",
+      "transliterationBn": "আল-আলামিন",
+      "meaningBn": "সকল জগতের",
+      "level": "medium",
+      "root": "ع ل م",
+      "partOfSpeechBn": "বহুবচন বিশেষ্য",
+      "grammarBn": "‘ـِينَ’ প্রত্যয় দিয়ে বহুবচন—মানুষ, জিন ও সকল সৃষ্টিজগৎ।",
+      "otherQuranExampleAr": "وَمَا أَرْسَلْنَـٰكَ إِلَّا رَحْمَةً لِّلْعَـٰلَمِينَ",
+      "otherQuranExampleRef": "কুরআন ২১:১০৭",
+      "otherQuranExampleMeaningBn": "আমি আপনাকে সকল জগতের জন্য রহমত হিসেবে পাঠিয়েছি।"
+    },
+    {
+      "id": "fat_09",
+      "orderIndex": 9,
+      "arabic": "مَٰلِكِ",
+      "transliterationBn": "মালিকি",
+      "meaningBn": "মালিক / অধিপতি",
+      "level": "medium",
+      "root": "م ل ك",
+      "partOfSpeechBn": "কর্তৃবাচক বিশেষ্য",
+      "grammarBn": "‘فَاعِل’ ওজনের শব্দ—পূর্ণ কর্তৃত্ববান মালিক।",
+      "otherQuranExampleAr": "مَلِكِ ٱلنَّاسِ",
+      "otherQuranExampleRef": "কুরআন ১১৪:২",
+      "otherQuranExampleMeaningBn": "মানুষের অধিপতি।"
+    },
+    {
+      "id": "fat_10",
+      "orderIndex": 10,
+      "arabic": "يَوْمِ",
+      "transliterationBn": "ইয়াওমি",
+      "meaningBn": "দিনের",
+      "level": "medium",
+      "root": "ي و م",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "সময়বাচক বিশেষ্য; ‘الدِّينِ’-এর সাথে মিলে ‘বিচারের দিন’।",
+      "otherQuranExampleAr": "إِلَىٰ يَوْمِ ٱلْقِيَـٰمَةِ",
+      "otherQuranExampleRef": "কুরআন ৩:৫৫",
+      "otherQuranExampleMeaningBn": "কিয়ামতের দিন পর্যন্ত।"
+    },
+    {
+      "id": "fat_11",
+      "orderIndex": 11,
+      "arabic": "ٱلدِّينِ",
+      "transliterationBn": "আদ-দিনি",
+      "meaningBn": "প্রতিদান / বিচার",
+      "level": "medium",
+      "root": "د ي ن",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "এখানে ‘দীন’ মানে কর্মফল ও বিচারের হিসাব।",
+      "otherQuranExampleAr": "وَمَا أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ",
+      "otherQuranExampleRef": "কুরআন ৮২:১৭",
+      "otherQuranExampleMeaningBn": "তুমি কি জানো প্রতিদানের দিন কী?"
+    },
+    {
+      "id": "fat_12",
+      "orderIndex": 12,
+      "arabic": "إِيَّاكَ",
+      "transliterationBn": "ইয়্যাকা",
+      "meaningBn": "একমাত্র আপনারই",
+      "level": "medium",
+      "root": "—",
+      "partOfSpeechBn": "সর্বনাম (দমির)",
+      "grammarBn": "ক্রিয়ার আগে বসায় অর্থ সীমিত ও জোরালো হয়—‘কেবল আপনারই’।",
+      "otherQuranExampleAr": "وَإِيَّاىَ فَٱتَّقُونِ",
+      "otherQuranExampleRef": "কুরআন ২:৪১",
+      "otherQuranExampleMeaningBn": "আর একমাত্র আমাকেই ভয় করো।"
+    },
+    {
+      "id": "fat_13",
+      "orderIndex": 13,
+      "arabic": "ٱلصِّرَٰطَ",
+      "transliterationBn": "আস-সিরাতা",
+      "meaningBn": "পথটি",
+      "level": "medium",
+      "root": "ص ر ط",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "কর্মকারক হওয়ায় শেষে যবর (ফাতহা) এসেছে।",
+      "otherQuranExampleAr": "إِنَّ ٱللَّهَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌ",
+      "otherQuranExampleRef": "কুরআন ৩:৫১",
+      "otherQuranExampleMeaningBn": "এটিই সরল-সঠিক পথ।"
+    },
+    {
+      "id": "fat_14",
+      "orderIndex": 14,
+      "arabic": "نَعْبُدُ",
+      "transliterationBn": "না‘বুদু",
+      "meaningBn": "আমরা ইবাদত করি",
+      "level": "advanced",
+      "root": "ع ب د",
+      "partOfSpeechBn": "বর্তমান/ভবিষ্যৎ ক্রিয়া",
+      "grammarBn": "‘نَ’ উপসর্গ = আমরা; বিনয় ও ভালোবাসার সাথে আনুগত্য করা।",
+      "otherQuranExampleAr": "أَلَّا نَعْبُدَ إِلَّا ٱللَّهَ",
+      "otherQuranExampleRef": "কুরআন ৩:৬৪",
+      "otherQuranExampleMeaningBn": "আমরা যেন আল্লাহ ছাড়া কারও ইবাদত না করি।"
+    },
+    {
+      "id": "fat_15",
+      "orderIndex": 15,
+      "arabic": "نَسْتَعِينُ",
+      "transliterationBn": "নাসতাঈনু",
+      "meaningBn": "আমরা সাহায্য চাই",
+      "level": "advanced",
+      "root": "ع و ن",
+      "partOfSpeechBn": "দশম ফর্ম ক্রিয়া (ইস্তিফ‘আল)",
+      "grammarBn": "‘اِسْتَـ’ বা ‘نَسْتَـ’ রূপ সাধারণত ‘চাওয়া/প্রার্থনা’ বোঝায়।",
+      "otherQuranExampleAr": "وَٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ",
+      "otherQuranExampleRef": "কুরআন ২:৪৫",
+      "otherQuranExampleMeaningBn": "ধৈর্য ও সালাতের মাধ্যমে সাহায্য চাও।"
+    },
+    {
+      "id": "fat_16",
+      "orderIndex": 16,
+      "arabic": "ٱهْدِنَا",
+      "transliterationBn": "ইহদিনা",
+      "meaningBn": "আমাদের পথ দেখান",
+      "level": "advanced",
+      "root": "ه د ي",
+      "partOfSpeechBn": "আদেশ/প্রার্থনা ক্রিয়া + সর্বনাম",
+      "grammarBn": "‘ٱهْدِ’ = পথ দেখান, ‘نَا’ = আমাদের; দোয়া অর্থে ব্যবহৃত।",
+      "otherQuranExampleAr": "فَٱهْدُونِ",
+      "otherQuranExampleRef": "কুরআন ২৬:৭৮",
+      "otherQuranExampleMeaningBn": "তিনিই আমাকে পথ দেখান।"
+    },
+    {
+      "id": "fat_17",
+      "orderIndex": 17,
+      "arabic": "ٱلْمُسْتَقِيمَ",
+      "transliterationBn": "আল-মুসতাকিমা",
+      "meaningBn": "সরল ও সুদৃঢ়",
+      "level": "advanced",
+      "root": "ق و م",
+      "partOfSpeechBn": "কর্তৃবাচক বিশেষণ (ইসম ফা‘ইল)",
+      "grammarBn": "‘ق و م’ (দাঁড়ানো/সোজা) থেকে বাঁকহীন সরল পথ।",
+      "otherQuranExampleAr": "يَهْدِى مَن يَشَآءُ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+      "otherQuranExampleRef": "কুরআন ২:১৪২",
+      "otherQuranExampleMeaningBn": "তিনি যাকে ইচ্ছা সরল পথে পরিচালিত করেন।"
+    },
+    {
+      "id": "fat_18",
+      "orderIndex": 18,
+      "arabic": "أَنْعَمْتَ",
+      "transliterationBn": "আন‘আমতা",
+      "meaningBn": "আপনি অনুগ্রহ করেছেন",
+      "level": "advanced",
+      "root": "ن ع م",
+      "partOfSpeechBn": "অতীতকালের ক্রিয়া",
+      "grammarBn": "শেষে ‘تَ’ যুক্ত হওয়ায় ‘আপনি করেছেন’ (একবচন পুংলিঙ্গ) বোঝায়।",
+      "otherQuranExampleAr": "ٱلَّذِى أَنْعَمَ عَلَيْهِم",
+      "otherQuranExampleRef": "কুরআন ৪:৬৯",
+      "otherQuranExampleMeaningBn": "যাদের ওপর আল্লাহ অনুগ্রহ করেছেন।"
+    },
+    {
+      "id": "fat_19",
+      "orderIndex": 19,
+      "arabic": "ٱلْمَغْضُوبِ",
+      "transliterationBn": "আল-মাগদুবি",
+      "meaningBn": "যাদের ওপর অসন্তুষ্টি",
+      "level": "advanced",
+      "root": "غ ض ب",
+      "partOfSpeechBn": "কর্মবাচক বিশেষ্য (ইসম মাফ‘উল)",
+      "grammarBn": "‘مَفْعُول’ ওজনে—যাদের প্রতি ক্রোধ/অসন্তুষ্টি এসেছে।",
+      "otherQuranExampleAr": "غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ",
+      "otherQuranExampleRef": "কুরআন ১:৭",
+      "otherQuranExampleMeaningBn": "যাদের ওপর গজব পড়েনি তাদের পথ।"
+    },
+    {
+      "id": "fat_20",
+      "orderIndex": 20,
+      "arabic": "ٱلضَّآلِّينَ",
+      "transliterationBn": "আদ-দাল্লিন",
+      "meaningBn": "পথভ্রষ্টরা",
+      "level": "advanced",
+      "root": "ض ل ل",
+      "partOfSpeechBn": "বহুবচন কর্তৃবাচক বিশেষ্য",
+      "grammarBn": "লম্বা মাদ্দে লাজিম আছে; জ্ঞান ছাড়া ভুল পথে যাওয়া বোঝায়।",
+      "otherQuranExampleAr": "وَوَجَدَكَ ضَآلًّا فَهَدَىٰ",
+      "otherQuranExampleRef": "কুরআন ৯৩:৭",
+      "otherQuranExampleMeaningBn": "তিনি আপনাকে পথান্বেষী পেয়ে পথ দেখিয়েছেন।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+      "meaningBn": "পরম করুণাময় অসীম দয়ালু আল্লাহর নামে।",
+      "sourceRef": "১:১ (তানজিল উসমানি)",
+      "wordIds": ["fat_01", "fat_02", "fat_03", "fat_04"]
+    },
+    {
+      "index": 2,
+      "arabic": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "meaningBn": "সকল প্রশংসা আল্লাহর জন্য, যিনি সকল জগতের প্রতিপালক।",
+      "sourceRef": "১:২ (তানজিল উসমানি)",
+      "wordIds": ["fat_05", "fat_06", "fat_07", "fat_08"]
+    },
+    {
+      "index": 3,
+      "arabic": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+      "meaningBn": "তিনি পরম করুণাময়, অসীম দয়ালু।",
+      "sourceRef": "১:৩ (তানজিল উসমানি)",
+      "wordIds": ["fat_03", "fat_04"]
+    },
+    {
+      "index": 4,
+      "arabic": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+      "meaningBn": "বিচার দিনের মালিক।",
+      "sourceRef": "১:৪ (তানজিল উসমানি)",
+      "wordIds": ["fat_09", "fat_10", "fat_11"]
+    },
+    {
+      "index": 5,
+      "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "meaningBn": "আমরা একমাত্র আপনারই ইবাদত করি এবং আপনারই কাছে সাহায্য চাই।",
+      "sourceRef": "১:৫ (তানজিল উসমানি)",
+      "wordIds": ["fat_12", "fat_14", "fat_15"]
+    },
+    {
+      "index": 6,
+      "arabic": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "meaningBn": "আমাদের সরল সঠিক পথ দেখান।",
+      "sourceRef": "১:৬ (তানজিল উসমানি)",
+      "wordIds": ["fat_16", "fat_13", "fat_17"]
+    },
+    {
+      "index": 7,
+      "arabic": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "meaningBn": "তাদের পথ, যাদের আপনি অনুগ্রহ করেছেন; তাদের নয় যাদের ওপর ক্রোধ আপতিত হয়েছে এবং যারা পথভ্রষ্ট।",
+      "sourceRef": "১:৭ (তানজিল উসমানি)",
+      "wordIds": ["fat_13", "fat_18", "fat_19", "fat_20"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "হিদায়াতের সহজ দোয়া",
+    "arabic": "اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي",
+    "meaningBn": "হে আল্লাহ, আমাকে সঠিক পথ দেখান এবং সত্যে অবিচল রাখুন।",
+    "source": "সহিহ মুসলিম ২৭২৫",
+    "verificationStatus": "verified_hadith"
+  },
+  "story": {
+    "titleBn": "বান্দা ও রবের কথোপকথন",
+    "bodyBn": "সহিহ মুসলিমের হাদিসে কুদসিতে এসেছে, আল্লাহ তাআলা সালাতকে নিজের ও বান্দার মাঝে ভাগ করেছেন। বান্দা যখন বলে ‘আল-হামদু লিল্লাহি রাব্বিল আলামিন’, আল্লাহ বলেন—‘আমার বান্দা আমার প্রশংসা করেছে।’ আর যখন বান্দা বলে ‘ইহদিনাস সিরাতাল মুসতাকিম’, আল্লাহ বলেন—‘এটি আমার বান্দার জন্য, সে যা চেয়েছে তাকে দেওয়া হবে।’",
+    "source": "সহিহ মুসলিম ৩৯৫",
+    "verificationStatus": "verified_hadith"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "‘আর-রাহমান’ ও ‘আর-রাহিম’ উভয়ের মূল অক্ষর কী?",
+      "answerBn": "ر ح م (দয়া করা)"
+    },
+    {
+      "promptBn": "‘ইয়্যাকা না‘বুদু’তে ‘ইয়্যাকা’ আগে কেন এসেছে?",
+      "answerBn": "সীমাবদ্ধতা ও জোর বোঝাতে—‘একমাত্র আপনারই’।"
+    },
+    {
+      "promptBn": "‘ইয়াওমিদ দীন’ অর্থ কী?",
+      "answerBn": "প্রতিদান বা বিচারের দিন।"
+    }
+  ]
+}

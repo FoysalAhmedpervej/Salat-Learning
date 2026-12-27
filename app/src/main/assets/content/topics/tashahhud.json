@@ -1,0 +1,137 @@
+{
+  "id": "tashahhud",
+  "titleBn": "তাশাহহুদ (আত্তাহিয়্যাতু)",
+  "titleAr": "التَّشَهُّدُ",
+  "section": "salat",
+  "postureKey": "jalsa",
+  "verificationStatus": "needs_verification",
+  "sourceName": "সহিহ বুখারি ও মুসলিম",
+  "sourceRef": "বুখারি ৮৩১; মুসলিম ৪০২",
+  "introBn": "বৈঠকে (কাদায়) তাশাহহুদ পাঠ করা হয়। এতে আল্লাহর প্রতি সম্মান, নবিজি (সা.)-এর প্রতি সালাম, নেককার বান্দাদের প্রতি শান্তি এবং একত্ববাদের সাক্ষ্য রয়েছে। সতর্কতা: পূর্ণ আরবি পাঠটি হাদিস গ্রন্থ থেকে চূড়ান্ত যাচাইয়ের জন্য চিহ্নিত।",
+  "introSource": "সহিহ বুখারি ৮৩১ (ইবনে মাসউদ রা.-এর বর্ণনা) — পূর্ণ আরবি পাঠ যাচাই প্রয়োজন",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘سَلَامٌ’ মানে শান্তি এবং ‘عَلَيْنَا’ মানে আমাদের ওপর।",
+    "medium": "‘أَشْهَدُ’ ক্রিয়া—‘আমি সাক্ষ্য দিই’। শুরুতে ‘أَ’ থাকায় আমি বোঝায়।",
+    "advanced": "‘التَّحِيَّاتُ’ বহুবচন শব্দ (মৌখিক ও আন্তরিক সকল সম্মান) এবং ‘الطَّيِّبَاتُ’ পবিত্র বাক্যসমূহ।"
+  },
+  "words": [
+    {
+      "id": "tsh_01",
+      "orderIndex": 1,
+      "arabic": "التَّحِيَّاتُ",
+      "transliterationBn": "আত-তাহিয়্যাতু",
+      "meaningBn": "সকল সম্মান ও অভিবাদন",
+      "level": "medium",
+      "root": "ح ي ي",
+      "partOfSpeechBn": "বহুবচন বিশেষ্য",
+      "grammarBn": "জীবন ও কল্যাণসূচক সকল শ্রদ্ধা নিবেদন।",
+      "otherQuranExampleAr": "وَإِذَا حُيِّيتُم بِتَحِيَّةٍ",
+      "otherQuranExampleRef": "কুরআন ৪:৮৬",
+      "otherQuranExampleMeaningBn": "যখন তোমাদের সম্মানসূচক অভিবাদন জানানো হয়।"
+    },
+    {
+      "id": "tsh_02",
+      "orderIndex": 2,
+      "arabic": "السَّلَامُ",
+      "transliterationBn": "আস-সালামু",
+      "meaningBn": "শান্তি ও নিরাপত্তা",
+      "level": "easy",
+      "root": "س ل م",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "‘সালিম’ বা নিরাপদ হওয়া থেকে শান্তির ঘোষণা।",
+      "otherQuranExampleAr": "سَلَـٰمٌ عَلَىٰ عِبَادِهِ",
+      "otherQuranExampleRef": "কুরআন ২৭:৫৯",
+      "otherQuranExampleMeaningBn": "তাঁর বান্দাদের ওপর শান্তি।"
+    },
+    {
+      "id": "tsh_03",
+      "orderIndex": 3,
+      "arabic": "الصَّالِحِينَ",
+      "transliterationBn": "আস-সালিহিনা",
+      "meaningBn": "সৎকর্মশীল বান্দারা",
+      "level": "medium",
+      "root": "ص ل ح",
+      "partOfSpeechBn": "বহুবচন বিশেষ্য",
+      "grammarBn": "সকল নেককার মানুষ ও ফেরেশতা এতে অন্তর্ভুক্ত।",
+      "otherQuranExampleAr": "وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّـٰلِحِينَ",
+      "otherQuranExampleRef": "কুরআন ২৭:১৯",
+      "otherQuranExampleMeaningBn": "আমাকে আপনার সৎকর্মশীল বান্দাদের অন্তর্ভুক্ত করুন।"
+    },
+    {
+      "id": "tsh_04",
+      "orderIndex": 4,
+      "arabic": "أَشْهَدُ",
+      "transliterationBn": "আশহাদু",
+      "meaningBn": "আমি সাক্ষ্য দিই",
+      "level": "easy",
+      "root": "ش ه د",
+      "partOfSpeechBn": "বর্তমান ক্রিয়া",
+      "grammarBn": "দৃঢ় বিশ্বাসের সাথে প্রকাশ্য ঘোষণা দেওয়া।",
+      "otherQuranExampleAr": "فَٱشْهَدُوا۟ بِأَنَّا مُسْلِمُونَ",
+      "otherQuranExampleRef": "কুরআন ৩:৬৪",
+      "otherQuranExampleMeaningBn": "সাক্ষী থাকো যে আমরা মুসলিম।"
+    },
+    {
+      "id": "tsh_05",
+      "orderIndex": 5,
+      "arabic": "عَبْدُهُ",
+      "transliterationBn": "আবদুহু",
+      "meaningBn": "তাঁর বান্দা",
+      "level": "easy",
+      "root": "ع ب د",
+      "partOfSpeechBn": "বিশেষ্য + সর্বনাম",
+      "grammarBn": "নবিজি (সা.)-এর সবচেয়ে সম্মানজনক পরিচয়—আল্লাহর বান্দা ও রাসুল।",
+      "otherQuranExampleAr": "سُبْحَـٰنَ ٱلَّذِى أَسْرَىٰ بِعَبْدِهِۦ",
+      "otherQuranExampleRef": "কুরআন ১৭:১",
+      "otherQuranExampleMeaningBn": "পবিত্র তিনি যিনি তাঁর বান্দাকে রাত্রিভ্রমণ করিয়েছেন।"
+    },
+    {
+      "id": "tsh_06",
+      "orderIndex": 6,
+      "arabic": "وَرَسُولُهُ",
+      "transliterationBn": "ওয়া রাসুলুহু",
+      "meaningBn": "এবং তাঁর রাসুল",
+      "level": "advanced",
+      "root": "ر س ل",
+      "partOfSpeechBn": "অব্যয় + বিশেষ্য + সর্বনাম",
+      "grammarBn": "‘ر س ل’ মানে প্রেরণ করা—আল্লাহর বার্তাবাহক।",
+      "otherQuranExampleAr": "مُّحَمَّدٌ رَّسُولُ ٱللَّهِ",
+      "otherQuranExampleRef": "কুরআন ৪৮:২৯",
+      "otherQuranExampleMeaningBn": "মুহাম্মদ আল্লাহর রাসুল।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ",
+      "meaningBn": "আমি সাক্ষ্য দিচ্ছি যে, আল্লাহ ছাড়া কোনো সত্য উপাস্য নেই। (পূর্ণ তাশাহহুদ পাঠ যাচাইকৃত মূল উৎস থেকে সংযোজনের অপেক্ষায়।)",
+      "sourceRef": "সহিহ বুখারি ৮৩১ — যাচাই প্রতীক্ষিত",
+      "wordIds": ["tsh_04", "tsh_05", "tsh_06"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "যাচাইকৃত হাদিস উৎস সংযোজন বাকি",
+    "arabic": "—",
+    "meaningBn": "এই বিভাগের অতিরিক্ত দোয়াটি অনুমোদিত হাদিস ডাটাবেজ থেকে সরাসরি আমদানির পর যুক্ত করা হবে।",
+    "source": "যাচাই প্রতীক্ষিত",
+    "verificationStatus": "needs_verification"
+  },
+  "story": {
+    "titleBn": "কুরআনের সূরার মতো তাশাহহুদ শেখা",
+    "bodyBn": "সহিহ বুখারি ও মুসলিমের বর্ণনায় এসেছে, সাহাবিরা যেমন গুরুত্ব দিয়ে কুরআনের সূরা শিখতেন, নবিজি (সা.) তাঁদের তেমনি যত্ন নিয়ে তাশাহহুদ শেখাতেন।",
+    "source": "সহিহ মুসলিম ৪০৩ — পূর্ণ ভাষ্য যাচাই প্রতীক্ষিত",
+    "verificationStatus": "needs_verification"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "‘আশহাদু’ শব্দের মূল অক্ষর কী?",
+      "answerBn": "ش ه د (সাক্ষ্য দেওয়া)"
+    },
+    {
+      "promptBn": "‘সালিহিন’ কারা?",
+      "answerBn": "সৎকর্মশীল বান্দারা।"
+    }
+  ]
+}

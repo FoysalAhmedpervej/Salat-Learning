@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Salat Arabic</string>
+    <string name="nav_topics">বিষয়</string>
+    <string name="nav_review">রিভিউ</string>
+    <string name="nav_progress">অগ্রগতি</string>
+    <string name="nav_bookmarks">সংরক্ষিত</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="search_hint">শব্দ, মূল অক্ষর বা বিষয় খুঁজুন…</string>
+    <string name="offline_badge">সম্পূর্ণ অফলাইন</string>
+</resources>

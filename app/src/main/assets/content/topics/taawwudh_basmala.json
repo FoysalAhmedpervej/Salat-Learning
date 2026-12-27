@@ -1,0 +1,130 @@
+{
+  "id": "taawwudh_basmala",
+  "titleBn": "তা‘আউয ও বাসমালা",
+  "titleAr": "التَّعَوُّذُ وَالبَسْمَلَةُ",
+  "section": "salat",
+  "postureKey": "qiyam",
+  "verificationStatus": "verified_tanzil",
+  "sourceName": "তানজিল কুরআন (উসমানি)",
+  "sourceRef": "কুরআন ১৬:৯৮; ১:১",
+  "introBn": "কুরআন তিলাওয়াতের আগে ‘তা‘আউয’ পাঠ করে শয়তানের কুমন্ত্রণা থেকে আল্লাহর আশ্রয় চাওয়া হয়। এরপর ‘বাসমালা’ পড়ে দয়ালু আল্লাহর নামে সূরা শুরু করা হয়।",
+  "introSource": "কুরআন ১৬:৯৮ (ফাইযা কারা’তাল কুরআনা ফাসতাঈয বিল্লাহি মিনাশ শাইতানির রাজিম)",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘مِنَ’ অর্থ ‘থেকে’ এবং ‘بِ’ অর্থ ‘দিয়ে/নামে’—দুটিই খুবই ব্যবহৃত অব্যয়।",
+    "medium": "‘أَعُوذُ’ বর্তমানকালের ক্রিয়া; শুরুতে ‘أَ’ মানে ‘আমি’। তাই অর্থ—‘আমি আশ্রয় চাই’।",
+    "advanced": "‘الرَّجِيمِ’ হলো ‘فَعِيل’ ওজনের শব্দ, অর্থ ‘বিতাড়িত বা অভিশপ্ত’। আর ‘الرَّحْمَـٰن’ ও ‘الرَّحِيم’ উভয়েই ‘ر ح م’ মূল থেকে।"
+  },
+  "words": [
+    {
+      "id": "taw_01",
+      "orderIndex": 1,
+      "arabic": "أَعُوذُ",
+      "transliterationBn": "আ‘উযু",
+      "meaningBn": "আমি আশ্রয় চাই",
+      "level": "easy",
+      "root": "ع و ذ",
+      "partOfSpeechBn": "বর্তমান ক্রিয়া",
+      "grammarBn": "‘أَ’ দিয়ে শুরু—একবচন উত্তম পুরুষ (আমি)।",
+      "otherQuranExampleAr": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+      "otherQuranExampleRef": "কুরআন ১১৩:১",
+      "otherQuranExampleMeaningBn": "বলো, আমি আশ্রয় চাই প্রভাতের রবের কাছে।"
+    },
+    {
+      "id": "taw_02",
+      "orderIndex": 2,
+      "arabic": "بِٱللَّهِ",
+      "transliterationBn": "বিল্লাহি",
+      "meaningBn": "আল্লাহর কাছে",
+      "level": "easy",
+      "root": "أ ل ه",
+      "partOfSpeechBn": "অব্যয় + বিশেষ্য",
+      "grammarBn": "‘بِ’ (সাহায্যে/কাছে) যুক্ত হওয়ায় শেষে যের।",
+      "otherQuranExampleAr": "وَمَن يَعْتَصِم بِٱللَّهِ",
+      "otherQuranExampleRef": "কুরআন ৩:১০১",
+      "otherQuranExampleMeaningBn": "যে আল্লাহকে দৃঢ়ভাবে আঁকড়ে ধরে।"
+    },
+    {
+      "id": "taw_03",
+      "orderIndex": 3,
+      "arabic": "مِنَ",
+      "transliterationBn": "মিনা",
+      "meaningBn": "থেকে",
+      "level": "easy",
+      "root": "—",
+      "partOfSpeechBn": "অব্যয় (হারফ জার)",
+      "grammarBn": "পরের শব্দের সাথে মিলিয়ে পড়তে নূন-এ যবর এসেছে।",
+      "otherQuranExampleAr": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+      "otherQuranExampleRef": "কুরআন ১১৪:৬",
+      "otherQuranExampleMeaningBn": "জিন ও মানুষের মধ্য থেকে।"
+    },
+    {
+      "id": "taw_04",
+      "orderIndex": 4,
+      "arabic": "ٱلشَّيْطَانِ",
+      "transliterationBn": "আশ-শাইতানি",
+      "meaningBn": "শয়তান",
+      "level": "medium",
+      "root": "ش ط ن",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "কল্যাণ থেকে দূরে সরে যাওয়া বা বিপথগামী সত্তা।",
+      "otherQuranExampleAr": "إِنَّ ٱلشَّيْطَـٰنَ لَكُمْ عَدُوٌّ",
+      "otherQuranExampleRef": "কুরআন ৩৫:৬",
+      "otherQuranExampleMeaningBn": "নিশ্চয় শয়তান তোমাদের শত্রু।"
+    },
+    {
+      "id": "taw_05",
+      "orderIndex": 5,
+      "arabic": "ٱلرَّجِيمِ",
+      "transliterationBn": "আর-রাজিমি",
+      "meaningBn": "বিতাড়িত",
+      "level": "advanced",
+      "root": "ر ج م",
+      "partOfSpeechBn": "বিশেষণ",
+      "grammarBn": "আল্লাহর রহমত থেকে বিতাড়িত।",
+      "otherQuranExampleAr": "فَٱخْرُجْ مِنْهَا فَإِنَّكَ رَجِيمٌ",
+      "otherQuranExampleRef": "কুরআন ১৫:৩৪",
+      "otherQuranExampleMeaningBn": "এখান থেকে বেরিয়ে যাও, তুমি বিতাড়িত।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "meaningBn": "আমি বিতাড়িত শয়তান থেকে আল্লাহর কাছে আশ্রয় চাই।",
+      "sourceRef": "কুরআন ১৬:৯৮ অনুসারে",
+      "wordIds": ["taw_01", "taw_02", "taw_03", "taw_04", "taw_05"]
+    },
+    {
+      "index": 2,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+      "meaningBn": "পরম করুণাময় অসীম দয়ালু আল্লাহর নামে।",
+      "sourceRef": "কুরআন ১:১ (তানজিল উসমানি)",
+      "wordIds": ["taw_02"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "মন স্থির রাখার কুরআনি দোয়া",
+    "arabic": "رَبِّ أَعُوذُ بِكَ مِنْ هَمَزَاتِ الشَّيَاطِينِ",
+    "meaningBn": "হে আমার রব, আমি শয়তানদের প্ররোচনা থেকে আপনার আশ্রয় চাই।",
+    "source": "কুরআন ২৩:৯৭",
+    "verificationStatus": "verified_tanzil"
+  },
+  "story": {
+    "titleBn": "মনোযোগের দরজা",
+    "bodyBn": "পড়াশোনা বা সালাত—যেখানেই মনোযোগ দরকার, মন অস্থির হয়ে পড়ে। সূরা আন-নাহলের ৯৮ নম্বর আয়াতে আল্লাহ তাই তিলাওয়াত শুরুর আগেই তাঁর আশ্রয় নিতে বলেছেন, যেন আমাদের মন শান্ত হয়ে অর্থের দিকে ফিরতে পারে।",
+    "source": "কুরআন ১৬:৯৮",
+    "verificationStatus": "verified_tanzil"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "‘আ‘উযু’ অর্থ কী?",
+      "answerBn": "আমি আশ্রয় চাই।"
+    },
+    {
+      "promptBn": "‘আর-রাজিম’ শব্দের মূল কী?",
+      "answerBn": "ر ج م (বিতাড়িত)"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "durud",
+  "titleBn": "দরূদ ইবরাহিম",
+  "titleAr": "الصَّلَاةُ الإِبْرَاهِيمِيَّةُ",
+  "section": "salat",
+  "postureKey": "jalsa",
+  "verificationStatus": "needs_verification",
+  "sourceName": "সহিহ বুখারি",
+  "sourceRef": "বুখারি ৩৩৭০",
+  "introBn": "শেষ বৈঠকে তাশাহহুদের পর নবিজি মুহাম্মদ (সা.) ও ইবরাহিম (আ.)-এর প্রতি রহমত ও বরকত চেয়ে দরূদ পাঠ করা হয়। পূর্ণ হরকতসহ পাঠটি চূড়ান্ত যাচাইয়ের পর হালনাগাদ হবে।",
+  "introSource": "সহিহ বুখারি ৩৩৭০ — পূর্ণ আরবি পাঠ যাচাই প্রতীক্ষিত",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘عَلَى’ একটি অব্যয়—অর্থ ‘ওপর/প্রতি’।",
+    "medium": "‘صَلِّ’ ও ‘بَارِكْ’ উভয়ই প্রার্থনাসূচক ক্রিয়া—রহমত ও বরকত বর্ষণ করুন।",
+    "advanced": "‘حَمِيدٌ’ (প্রশংসিত) ও ‘مَجِيدٌ’ (গৌরবময়) আল্লাহর দুটি সুন্দর গুণবাচক নাম।"
+  },
+  "words": [
+    {
+      "id": "dur_01",
+      "orderIndex": 1,
+      "arabic": "بَارِكْ",
+      "transliterationBn": "বারিক",
+      "meaningBn": "বরকত দান করুন",
+      "level": "easy",
+      "root": "ب ر ك",
+      "partOfSpeechBn": "প্রার্থনাসূচক ক্রিয়া",
+      "grammarBn": "স্থায়ী কল্যাণ ও বৃদ্ধি প্রার্থনা করা।",
+      "otherQuranExampleAr": "وَتَبَارَكَ اسْمُكَ",
+      "otherQuranExampleRef": "সুনান আবু দাউদ ৭৭৫",
+      "otherQuranExampleMeaningBn": "আপনার নাম বরকতময়।"
+    },
+    {
+      "id": "dur_02",
+      "orderIndex": 2,
+      "arabic": "حَمِيدٌ",
+      "transliterationBn": "হামিদুন",
+      "meaningBn": "প্রশংসিত",
+      "level": "medium",
+      "root": "ح م د",
+      "partOfSpeechBn": "বিশেষণ",
+      "grammarBn": "যিনি সকল অবস্থায় প্রশংসার যোগ্য।",
+      "otherQuranExampleAr": "إِنَّهُۥ حَمِيدٌ مَّجِيدٌ",
+      "otherQuranExampleRef": "কুরআন ১১:৭৩",
+      "otherQuranExampleMeaningBn": "নিশ্চয় তিনি প্রশংসিত, মহিমান্বিত।"
+    },
+    {
+      "id": "dur_03",
+      "orderIndex": 3,
+      "arabic": "مَجِيدٌ",
+      "transliterationBn": "মাজিদুন",
+      "meaningBn": "মহিমান্বিত",
+      "level": "medium",
+      "root": "م ج د",
+      "partOfSpeechBn": "বিশেষণ",
+      "grammarBn": "অসীম গৌরব ও মর্যাদার অধিকারী।",
+      "otherQuranExampleAr": "ذُو ٱلْعَرْشِ ٱلْمَجِيدُ",
+      "otherQuranExampleRef": "কুরআন ৮৫:১৫",
+      "otherQuranExampleMeaningBn": "মহিমান্বিত আরশের অধিপতি।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "إِنَّكَ حَمِيدٌ مَجِيدٌ",
+      "meaningBn": "নিশ্চয়ই আপনি প্রশংসিত ও মহিমান্বিত। (দরূদের পূর্ণ পাঠ যাচাইকৃত উৎস থেকে সংযোজনের অপেক্ষায়।)",
+      "sourceRef": "সহিহ বুখারি ৩৩৭০ — যাচাই প্রতীক্ষিত",
+      "wordIds": ["dur_02", "dur_03"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "নবিজির প্রতি দরূদের ফজিলত",
+    "arabic": "—",
+    "meaningBn": "পূর্ণ যাচাইকৃত আরবি পাঠ ও অতিরিক্ত দোয়া অনুমোদিত হাদিস ফাইল থেকে যুক্ত করা হবে।",
+    "source": "যাচাই প্রতীক্ষিত",
+    "verificationStatus": "needs_verification"
+  },
+  "story": {
+    "titleBn": "দরূদের শিক্ষা",
+    "bodyBn": "সাহাবিরা যখন জিজ্ঞেস করেছিলেন—‘আমরা কীভাবে আপনার ওপর সালাত (দরূদ) পাঠ করব?’ তখন নবিজি (সা.) তাঁদের এই দরূদ শিক্ষা দিয়েছিলেন।",
+    "source": "সহিহ বুখারি ৩৩৭০ — যাচাই প্রতীক্ষিত",
+    "verificationStatus": "needs_verification"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "‘হামিদ’ ও ‘মাজিদ’ কোন আয়াতে একসাথে এসেছে?",
+      "answerBn": "কুরআন ১১:৭৩"
+    }
+  ]
+}

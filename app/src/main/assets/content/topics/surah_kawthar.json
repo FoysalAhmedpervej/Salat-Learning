@@ -1,0 +1,165 @@
+{
+  "id": "surah_kawthar",
+  "titleBn": "সূরা আল-কাওসার",
+  "titleAr": "سُورَةُ الْكَوْثَرِ",
+  "section": "surah",
+  "postureKey": "qiyam",
+  "verificationStatus": "verified_tanzil",
+  "sourceName": "তানজিল কুরআন (উসমানি)",
+  "sourceRef": "সূরা ১০৮, আয়াত ১–৩",
+  "introBn": "সূরা আল-কাওসার কুরআনের সবচেয়ে ছোট সূরা। এতে আল্লাহ নবিজি (সা.)-কে অঢেল কল্যাণ (কাওসার) দানের সুসংবাদ দিয়েছেন এবং কৃতজ্ঞতার প্রকাশ হিসেবে সালাত ও কুরবানির নির্দেশ দিয়েছেন।",
+  "introSource": "কুরআন ১০৮:১–৩ (তানজিল উসমানি)",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘إِنَّا’ মানে ‘নিশ্চয়ই আমরা’ (সম্মানসূচক বহুবচন, আল্লাহর জন্য)।",
+    "medium": "‘فَصَلِّ’ এর ‘فَ’ মানে ‘অতএব’; ‘صَلِّ’ অর্থ ‘সালাত আদায় করো’ (আদেশ ক্রিয়া)।",
+    "advanced": "‘شَانِئَكَ’ অর্থ ‘তোমার প্রতি বিদ্বেষী’; আর ‘الْأَبْتَرُ’ অর্থ ‘নির্বংশ বা যার নাম মুছে যায়’।"
+  },
+  "words": [
+    {
+      "id": "kaw_01",
+      "orderIndex": 1,
+      "arabic": "إِنَّآ",
+      "transliterationBn": "ইন্না",
+      "meaningBn": "নিশ্চয়ই আমরা",
+      "level": "easy",
+      "root": "—",
+      "partOfSpeechBn": "নিশ্চয়তা অব্যয় + সর্বনাম",
+      "grammarBn": "গৌরব ও সম্মান বোঝাতে আল্লাহ বহুবচন ব্যবহার করেছেন।",
+      "otherQuranExampleAr": "إِنَّا أَنزَلْنَـٰهُ فِى لَيْلَةِ ٱلْقَدْرِ",
+      "otherQuranExampleRef": "কুরআন ৯৭:১",
+      "otherQuranExampleMeaningBn": "নিশ্চয়ই আমি তা কদরের রাতে নাজিল করেছি।"
+    },
+    {
+      "id": "kaw_02",
+      "orderIndex": 2,
+      "arabic": "أَعْطَيْنَٰكَ",
+      "transliterationBn": "আ‘তাইনাকা",
+      "meaningBn": "আপনাকে দান করেছি",
+      "level": "medium",
+      "root": "ع ط و",
+      "partOfSpeechBn": "অতীত ক্রিয়া + সর্বনাম",
+      "grammarBn": "‘نَا’ = আমরা, ‘كَ’ = আপনাকে।",
+      "otherQuranExampleAr": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ",
+      "otherQuranExampleRef": "কুরআন ৯৩:৫",
+      "otherQuranExampleMeaningBn": "অচিরেই তোমার রব তোমাকে দান করবেন।"
+    },
+    {
+      "id": "kaw_03",
+      "orderIndex": 3,
+      "arabic": "ٱلْكَوْثَرَ",
+      "transliterationBn": "আল-কাওসারা",
+      "meaningBn": "অফুরন্ত কল্যাণ / কাওসার",
+      "level": "medium",
+      "root": "ك ث ر",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "‘فَوْعَل’ ওজনে বিপুল প্রাচুর্য ও জান্নাতের ঝর্ণা বোঝায়।",
+      "otherQuranExampleAr": "خَيْرًا كَثِيرًا",
+      "otherQuranExampleRef": "কুরআন ২:২৬৯",
+      "otherQuranExampleMeaningBn": "অফুরন্ত কল্যাণ।"
+    },
+    {
+      "id": "kaw_04",
+      "orderIndex": 4,
+      "arabic": "فَصَلِّ",
+      "transliterationBn": "ফাসাল্লি",
+      "meaningBn": "অতএব সালাত আদায় করো",
+      "level": "easy",
+      "root": "ص ل و",
+      "partOfSpeechBn": "অব্যয় + আদেশ ক্রিয়া",
+      "grammarBn": "কৃতজ্ঞতার প্রধান কাজ হলো সালাত।",
+      "otherQuranExampleAr": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ",
+      "otherQuranExampleRef": "কুরআন ২:৪৩",
+      "otherQuranExampleMeaningBn": "এবং সালাত কায়েম করো।"
+    },
+    {
+      "id": "kaw_05",
+      "orderIndex": 5,
+      "arabic": "وَٱنْحَرْ",
+      "transliterationBn": "ওয়ানহার",
+      "meaningBn": "এবং কুরবানি করো",
+      "level": "medium",
+      "root": "ن ح ر",
+      "partOfSpeechBn": "আদেশ ক্রিয়া",
+      "grammarBn": "আল্লাহর নামে উৎসর্গ করা।",
+      "otherQuranExampleAr": "فَكُلُوا۟ مِنْهَا وَأَطْعِمُوا۟",
+      "otherQuranExampleRef": "কুরআন ২২:২৮",
+      "otherQuranExampleMeaningBn": "তোমরা তা থেকে খাও ও অভাবীদের খাওয়াও।"
+    },
+    {
+      "id": "kaw_06",
+      "orderIndex": 6,
+      "arabic": "شَانِئَكَ",
+      "transliterationBn": "শানিআকা",
+      "meaningBn": "তোমার বিদ্বেষী/শত্রু",
+      "level": "advanced",
+      "root": "ش ن أ",
+      "partOfSpeechBn": "কর্তৃবাচক বিশেষ্য + সর্বনাম",
+      "grammarBn": "যে তোমার প্রতি হিংসা ও শত্রুতা রাখে।",
+      "otherQuranExampleAr": "لَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ",
+      "otherQuranExampleRef": "কুরআন ৫:৮",
+      "otherQuranExampleMeaningBn": "কোনো সম্প্রদায়ের বিদ্বেষ যেন তোমাদের অবিচারে না ঠেলে দেয়।"
+    },
+    {
+      "id": "kaw_07",
+      "orderIndex": 7,
+      "arabic": "ٱلْأَبْتَرُ",
+      "transliterationBn": "আল-আবতারু",
+      "meaningBn": "কর্তিত / স্মৃতিহীন",
+      "level": "advanced",
+      "root": "ب ت ر",
+      "partOfSpeechBn": "বিশেষণ",
+      "grammarBn": "যার কল্যাণ ও সুনাম থেমে যায়।",
+      "otherQuranExampleAr": "وَرَفَعْنَا لَكَ ذِكْرَكَ",
+      "otherQuranExampleRef": "কুরআন ৯৪:৪",
+      "otherQuranExampleMeaningBn": "এবং আমি আপনার খ্যাতি উচ্চ করেছি।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+      "meaningBn": "নিশ্চয়ই আমি আপনাকে কাওসার (অফুরন্ত কল্যাণ) দান করেছি।",
+      "sourceRef": "১০৮:১ (তানজিল উসমানি)",
+      "wordIds": ["kaw_01", "kaw_02", "kaw_03"]
+    },
+    {
+      "index": 2,
+      "arabic": "فَصَلِّ لِرَبِّكَ وَٱنْحَرْ",
+      "meaningBn": "অতএব আপনার রবের জন্য সালাত আদায় করুন ও কুরবানি করুন।",
+      "sourceRef": "১০৮:২ (তানজিল উসমানি)",
+      "wordIds": ["kaw_04", "kaw_05"]
+    },
+    {
+      "index": 3,
+      "arabic": "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ",
+      "meaningBn": "নিশ্চয় আপনার বিদ্বেষীই হলো নির্বংশ/কল্যাণহীন।",
+      "sourceRef": "১০৮:৩ (তানজিল উসমানি)",
+      "wordIds": ["kaw_06", "kaw_07"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "কৃতজ্ঞতার দোয়া",
+    "arabic": "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ",
+    "meaningBn": "হে আমার রব, আমাকে আপনার নেয়ামতের শুকরিয়া আদায় করার তাওফিক দিন।",
+    "source": "কুরআন ২৭:১৯",
+    "verificationStatus": "verified_tanzil"
+  },
+  "story": {
+    "titleBn": "জান্নাতের নহর কাওসার",
+    "bodyBn": "সহিহ বুখারিতে আনাস (রা.) থেকে বর্ণিত, কাওসার হলো একটি বিশেষ নহর, যা আল্লাহ নবিজি (সা.)-কে জান্নাতে দান করেছেন। বিপদ বা সমালোচনার সময় এই সূরা শেখায় যে আল্লাহর কাছে কৃতজ্ঞতা ও সালাতই প্রকৃত সান্ত্বনা।",
+    "source": "সহিহ বুখারি ৬৫৮১",
+    "verificationStatus": "verified_hadith"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "‘আল-কাওসার’ শব্দের মূল অক্ষর কী?",
+      "answerBn": "ك ث ر (প্রাচুর্য বা আধিক্য)"
+    },
+    {
+      "promptBn": "‘ফাসাল্লি’ এর ‘فَ’ কী বোঝায়?",
+      "answerBn": "‘অতএব’—আগের অনুগ্রহের কারণে সালাত আদায়ের নির্দেশ।"
+    }
+  ]
+}

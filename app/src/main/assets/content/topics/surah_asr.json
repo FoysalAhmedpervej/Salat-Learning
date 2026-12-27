@@ -1,0 +1,179 @@
+{
+  "id": "surah_asr",
+  "titleBn": "সূরা আল-আসর",
+  "titleAr": "سُورَةُ الْعَصْرِ",
+  "section": "surah",
+  "postureKey": "qiyam",
+  "verificationStatus": "verified_tanzil",
+  "sourceName": "তানজিল কুরআন (উসমানি)",
+  "sourceRef": "সূরা ১০৩, আয়াত ১–৩",
+  "introBn": "মাত্র তিনটি আয়াতে সূরা আল-আসর মানুষের জীবনের সফলতা ও ক্ষতির মূল সূত্র তুলে ধরে: সময়ের শপথ নিয়ে বলা হয়েছে—ইমান, সৎকর্ম, সত্যের উপদেশ ও ধৈর্যের উপদেশ ছাড়া সবাই ক্ষতিগ্রস্ত।",
+  "introSource": "কুরআন ১০৩:১–৩ (তানজিল উসমানি)",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘وَ’ কখনো ‘এবং’ বোঝায়, আবার কখনো ‘শপথ’ অর্থে আসে—যেমন ‘وَٱلْعَصْرِ’ (সময়ের শপথ)।",
+    "medium": "‘إِلَّا’ মানে ‘ব্যতীত/ছাড়া’। এটি আগের বক্তব্য থেকে ব্যতিক্রম দেখায়।",
+    "advanced": "‘تَوَاصَوْا’ (ষষ্ঠ ফর্ম) অর্থ পরস্পরকে উপদেশ দেওয়া—অর্থাৎ নিজের একা ভালো থাকা নয়, অন্যকেও সত্য ও ধৈর্যে উৎসাহ দেওয়া।"
+  },
+  "words": [
+    {
+      "id": "asr_01",
+      "orderIndex": 1,
+      "arabic": "وَٱلْعَصْرِ",
+      "transliterationBn": "ওয়াল-‘আসরি",
+      "meaningBn": "সময়ের শপথ",
+      "level": "easy",
+      "root": "ع ص ر",
+      "partOfSpeechBn": "শপথসূচক অব্যয় + বিশেষ্য",
+      "grammarBn": "শপথের ‘وَ’ এর কারণে শেষে যের (কাসরা) হয়েছে।",
+      "otherQuranExampleAr": "وَٱلضُّحَىٰ",
+      "otherQuranExampleRef": "কুরআন ৯৩:১",
+      "otherQuranExampleMeaningBn": "পূর্বাহ্নের শপথ।"
+    },
+    {
+      "id": "asr_02",
+      "orderIndex": 2,
+      "arabic": "ٱلْإِنسَٰنَ",
+      "transliterationBn": "আল-ইনসানা",
+      "meaningBn": "মানুষ",
+      "level": "easy",
+      "root": "أ ن س",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "‘إِنَّ’ এর কারণে শেষে যবর (ফাতহা) হয়েছে।",
+      "otherQuranExampleAr": "خَلَقَ ٱلْإِنسَـٰنَ",
+      "otherQuranExampleRef": "কুরআন ৫৫:৩",
+      "otherQuranExampleMeaningBn": "তিনি মানুষ সৃষ্টি করেছেন।"
+    },
+    {
+      "id": "asr_03",
+      "orderIndex": 3,
+      "arabic": "خُسْرٍ",
+      "transliterationBn": "খুসরিন",
+      "meaningBn": "ক্ষতির মধ্যে",
+      "level": "easy",
+      "root": "خ س ر",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "সময় ফুরিয়ে যাওয়ার ফলে জীবনের ক্ষতি বোঝায়।",
+      "otherQuranExampleAr": "فَأُو۟لَـٰئِكَ هُمُ ٱلْخَـٰسِرُونَ",
+      "otherQuranExampleRef": "কুরআন ২:২৭",
+      "otherQuranExampleMeaningBn": "তারাই ক্ষতিগ্রস্ত।"
+    },
+    {
+      "id": "asr_04",
+      "orderIndex": 4,
+      "arabic": "ءَامَنُوا۟",
+      "transliterationBn": "আমানু",
+      "meaningBn": "যারা ইমান এনেছে",
+      "level": "medium",
+      "root": "أ م ن",
+      "partOfSpeechBn": "অতীত ক্রিয়া (বহুবচন)",
+      "grammarBn": "শেষে ‘و۟’ বহুবচন ‘তারা’ বোঝায়।",
+      "otherQuranExampleAr": "يَـٰأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟",
+      "otherQuranExampleRef": "কুরআন ২:১৫৩",
+      "otherQuranExampleMeaningBn": "হে মুমিনগণ!"
+    },
+    {
+      "id": "asr_05",
+      "orderIndex": 5,
+      "arabic": "ٱلصَّٰلِحَٰتِ",
+      "transliterationBn": "আস-সালিহাতি",
+      "meaningBn": "সৎকর্মসমূহ",
+      "level": "medium",
+      "root": "ص ل ح",
+      "partOfSpeechBn": "বহুবচন বিশেষ্য",
+      "grammarBn": "কল্যাণকর ও উপকারী ভালো কাজ।",
+      "otherQuranExampleAr": "وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ",
+      "otherQuranExampleRef": "কুরআন ২:২৫",
+      "otherQuranExampleMeaningBn": "এবং তারা সৎকর্ম করেছে।"
+    },
+    {
+      "id": "asr_06",
+      "orderIndex": 6,
+      "arabic": "وَتَوَاصَوْا۟",
+      "transliterationBn": "ওয়া তাওয়াসাও",
+      "meaningBn": "এবং পরস্পরকে উপদেশ দিয়েছে",
+      "level": "advanced",
+      "root": "و ص ي",
+      "partOfSpeechBn": "ষষ্ঠ ফর্ম ক্রিয়া",
+      "grammarBn": "পারস্পরিক উপদেশ ও উৎসাহ প্রদান।",
+      "otherQuranExampleAr": "وَتَوَاصَوْا۟ بِٱلصَّبْرِ",
+      "otherQuranExampleRef": "কুরআন ৯০:১৭",
+      "otherQuranExampleMeaningBn": "এবং পরস্পরকে ধৈর্যের উপদেশ দিয়েছে।"
+    },
+    {
+      "id": "asr_07",
+      "orderIndex": 7,
+      "arabic": "بِٱلْحَقِّ",
+      "transliterationBn": "বিল-হাক্কি",
+      "meaningBn": "সত্যের (ব্যাপারে)",
+      "level": "medium",
+      "root": "ح ق ق",
+      "partOfSpeechBn": "অব্যয় + বিশেষ্য",
+      "grammarBn": "স্থির ও ন্যায়সঙ্গত সত্য।",
+      "otherQuranExampleAr": "جَآءَ ٱلْحَقُّ",
+      "otherQuranExampleRef": "কুরআন ১৭:৮১",
+      "otherQuranExampleMeaningBn": "সত্য এসে গেছে।"
+    },
+    {
+      "id": "asr_08",
+      "orderIndex": 8,
+      "arabic": "بِٱلصَّبْرِ",
+      "transliterationBn": "বিস-সাবরি",
+      "meaningBn": "ধৈর্যের (ব্যাপারে)",
+      "level": "easy",
+      "root": "ص ب ر",
+      "partOfSpeechBn": "অব্যয় + বিশেষ্য",
+      "grammarBn": "সৎকাজে অবিচল থাকা ও কষ্টে স্থির থাকা।",
+      "otherQuranExampleAr": "إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+      "otherQuranExampleRef": "কুরআন ২:১৫৩",
+      "otherQuranExampleMeaningBn": "নিশ্চয় আল্লাহ ধৈর্যশীলদের সাথে আছেন।"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "وَٱلْعَصْرِ",
+      "meaningBn": "সময়ের শপথ।",
+      "sourceRef": "১০৩:১ (তানজিল উসমানি)",
+      "wordIds": ["asr_01"]
+    },
+    {
+      "index": 2,
+      "arabic": "إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ",
+      "meaningBn": "নিশ্চয় মানুষ ক্ষতির মধ্যে রয়েছে।",
+      "sourceRef": "১০৩:২ (তানজিল উসমানি)",
+      "wordIds": ["asr_02", "asr_03"]
+    },
+    {
+      "index": 3,
+      "arabic": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ",
+      "meaningBn": "তারা ছাড়া যারা ইমান এনেছে, সৎকর্ম করেছে, এবং পরস্পরকে সত্য ও ধৈর্যের উপদেশ দিয়েছে।",
+      "sourceRef": "১০৩:৩ (তানজিল উসমানি)",
+      "wordIds": ["asr_04", "asr_05", "asr_06", "asr_07", "asr_08"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "ধৈর্য ও দৃঢ়তার দোয়া",
+    "arabic": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا",
+    "meaningBn": "হে আমাদের রব, আমাদের ওপর ধৈর্য ঢেলে দিন।",
+    "source": "কুরআন ২:২৫০",
+    "verificationStatus": "verified_tanzil"
+  },
+  "story": {
+    "titleBn": "সাহাবিদের বিদায়ের সূরা",
+    "bodyBn": "তাবারানির বর্ণনায় এসেছে, দুই সাহাবি দেখা হলে সূরা আল-আসর না পড়ে বিদায় নিতেন না। ইমাম শাফিঈ (রহ.) বলেছিলেন—মানুষ যদি কেবল এই সূরা নিয়েই গভীরভাবে চিন্তা করত, তবে তা তাদের পথনির্দেশের জন্য যথেষ্ট হতো।",
+    "source": "মু‘জামুল আওসাত (তাবারানি) — সনদ পর্যালোচনার জন্য চিহ্নিত",
+    "verificationStatus": "needs_verification"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "সূরা আল-আসরে সফলতার কয়টি শর্ত আছে?",
+      "answerBn": "চারটি—ইমান, সৎকর্ম, সত্যের উপদেশ ও ধৈর্যের উপদেশ।"
+    },
+    {
+      "promptBn": "‘খুসরিন’ শব্দের মূল অক্ষর কী?",
+      "answerBn": "خ س ر (ক্ষতিগ্রস্ত হওয়া)"
+    }
+  ]
+}

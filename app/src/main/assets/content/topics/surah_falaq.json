@@ -1,0 +1,165 @@
+{
+  "id": "surah_falaq",
+  "titleBn": "সূরা আল-ফালাক",
+  "titleAr": "سُورَةُ الْفَلَقِ",
+  "section": "surah",
+  "postureKey": "qiyam",
+  "verificationStatus": "verified_tanzil",
+  "sourceName": "তানজিল কুরআন (উসমানি)",
+  "sourceRef": "সূরা ১১৩, আয়াত ১–৫",
+  "introBn": "সূরা আল-ফালাক ও আন-নাস একসাথে ‘মুআওয়িযাতাইন’ (আশ্রয়ের দুটি সূরা) নামে পরিচিত। এতে বাহ্যিক সকল অনিষ্ট—অন্ধকার, যাদু ও হিংসা—থেকে আল্লাহর আশ্রয় চাওয়া হয়।",
+  "introSource": "কুরআন ১১৩:১–৫ (তানজিল উসমানি)",
+  "audioAttribution": "অডিও প্লেয়ার প্রস্তুত — লাইসেন্সপ্রাপ্ত অফলাইন অডিও যুক্ত করা যাবে",
+  "audioAssetPath": null,
+  "grammarNotes": {
+    "easy": "‘مِن شَرِّ’ মানে ‘অনিষ্ট থেকে’—এই বাক্যাংশটি সূরা ফালাকে চারবার পুনরাবৃত্ত হয়েছে।",
+    "medium": "‘إِذَا’ অর্থ ‘যখন’। এটি সময় বোঝাতে আসে—‘যখন অন্ধকার গভীর হয়’, ‘যখন হিংসা করে’।",
+    "advanced": "‘النَّفَّاثَاتِ’ বহুবচন শব্দ; ‘فَعَّال’ ওজনে বারবার ফুঁক দেওয়াকে বোঝায়।"
+  },
+  "words": [
+    {
+      "id": "fal_01",
+      "orderIndex": 1,
+      "arabic": "ٱلْفَلَقِ",
+      "transliterationBn": "আল-ফালাকি",
+      "meaningBn": "প্রভাত / ঊষা",
+      "level": "easy",
+      "root": "ف ل ق",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "রাতের অন্ধকার চিরে সকাল ফুটে ওঠা।",
+      "otherQuranExampleAr": "فَالِقُ ٱلْإِصْبَاحِ",
+      "otherQuranExampleRef": "কুরআন ৬:৯৬",
+      "otherQuranExampleMeaningBn": "তিনিই প্রভাতের উদ্ভাসক।"
+    },
+    {
+      "id": "fal_02",
+      "orderIndex": 2,
+      "arabic": "شَرِّ",
+      "transliterationBn": "শাররি",
+      "meaningBn": "অনিষ্ট / ক্ষতি",
+      "level": "easy",
+      "root": "ش ر ر",
+      "partOfSpeechBn": "বিশেষ্য",
+      "grammarBn": "যা ক্ষতিকর বা কষ্টদায়ক।",
+      "otherQuranExampleAr": "مِن شَرِّ ٱلْوَسْوَاسِ",
+      "otherQuranExampleRef": "কুরআন ১১৪:৪",
+      "otherQuranExampleMeaningBn": "কুমন্ত্রণাদাতার অনিষ্ট থেকে।"
+    },
+    {
+      "id": "fal_03",
+      "orderIndex": 3,
+      "arabic": "خَلَقَ",
+      "transliterationBn": "খালাকা",
+      "meaningBn": "সৃষ্টি করেছেন",
+      "level": "easy",
+      "root": "خ ل ق",
+      "partOfSpeechBn": "অতীত ক্রিয়া",
+      "grammarBn": "যিনি অস্তিত্বহীন থেকে সবকিছু সৃষ্টি করেছেন।",
+      "otherQuranExampleAr": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+      "otherQuranExampleRef": "কুরআন ৯৬:১",
+      "otherQuranExampleMeaningBn": "পড়ো তোমার রবের নামে, যিনি সৃষ্টি করেছেন।"
+    },
+    {
+      "id": "fal_04",
+      "orderIndex": 4,
+      "arabic": "غَاسِقٍ",
+      "transliterationBn": "গাসিকিন",
+      "meaningBn": "গভীর রাত/অন্ধকার",
+      "level": "medium",
+      "root": "غ س ق",
+      "partOfSpeechBn": "কর্তৃবাচক বিশেষ্য",
+      "grammarBn": "যখন অন্ধকার চারদিকে ছড়িয়ে পড়ে।",
+      "otherQuranExampleAr": "إِلَىٰ غَسَقِ ٱلَّيْلِ",
+      "otherQuranExampleRef": "কুরআন ১৭:৭৮",
+      "otherQuranExampleMeaningBn": "রাতের অন্ধকার ঘনিয়ে আসা পর্যন্ত।"
+    },
+    {
+      "id": "fal_05",
+      "orderIndex": 5,
+      "arabic": "ٱلنَّفَّـٰثَـٰتِ",
+      "transliterationBn": "আন-নাফফাসাতি",
+      "meaningBn": "ফুঁক দানকারিণী",
+      "level": "advanced",
+      "root": "ن ف ث",
+      "partOfSpeechBn": "বহুবচন বিশেষ্য",
+      "grammarBn": "গ্রন্থিতে ফুঁক দিয়ে ক্ষতি করার চেষ্টা।",
+      "otherQuranExampleAr": "فِى ٱلْعُقَدِ",
+      "otherQuranExampleRef": "কুরআন ১১৩:৪",
+      "otherQuranExampleMeaningBn": "গ্রন্থিসমূহের মধ্যে।"
+    },
+    {
+      "id": "fal_06",
+      "orderIndex": 6,
+      "arabic": "حَاسِدٍ",
+      "transliterationBn": "হাসিদিন",
+      "meaningBn": "হিংসুক",
+      "level": "medium",
+      "root": "ح س د",
+      "partOfSpeechBn": "কর্তৃবাচক বিশেষ্য",
+      "grammarBn": "অন্যের ভালো দেখে যে ক্ষতি কামনা করে।",
+      "otherQuranExampleAr": "أَمْ يَحْسُدُونَ ٱلنَّاسَ",
+      "otherQuranExampleRef": "কুরআন ৪:৫৪",
+      "otherQuranExampleMeaningBn": "নাকি তারা মানুষকে হিংসা করে?"
+    }
+  ],
+  "verses": [
+    {
+      "index": 1,
+      "arabic": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+      "meaningBn": "বলুন, আমি প্রভাতের রবের আশ্রয় চাই।",
+      "sourceRef": "১১৩:১ (তানজিল উসমানি)",
+      "wordIds": ["fal_01"]
+    },
+    {
+      "index": 2,
+      "arabic": "مِن شَرِّ مَا خَلَقَ",
+      "meaningBn": "তিনি যা সৃষ্টি করেছেন তার অনিষ্ট থেকে।",
+      "sourceRef": "১১৩:২ (তানজিল উসমানি)",
+      "wordIds": ["fal_02", "fal_03"]
+    },
+    {
+      "index": 3,
+      "arabic": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+      "meaningBn": "এবং গভীর রাতের অন্ধকারের অনিষ্ট থেকে, যখন তা ছড়িয়ে পড়ে।",
+      "sourceRef": "১১৩:৩ (তানজিল উসমানি)",
+      "wordIds": ["fal_02", "fal_04"]
+    },
+    {
+      "index": 4,
+      "arabic": "وَمِن شَرِّ ٱلنَّفَّـٰثَـٰتِ فِى ٱلْعُقَدِ",
+      "meaningBn": "এবং গ্রন্থিতে ফুঁকদানকারিণীদের অনিষ্ট থেকে।",
+      "sourceRef": "১১৩:৪ (তানজিল উসমানি)",
+      "wordIds": ["fal_02", "fal_05"]
+    },
+    {
+      "index": 5,
+      "arabic": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "meaningBn": "এবং হিংসুকের অনিষ্ট থেকে, যখন সে হিংসা করে।",
+      "sourceRef": "১১৩:৫ (তানজিল উসমানি)",
+      "wordIds": ["fal_02", "fal_06"]
+    }
+  ],
+  "extraDua": {
+    "titleBn": "নিরাপত্তার সকাল-সন্ধ্যা দোয়া",
+    "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+    "meaningBn": "আমি আল্লাহর পূর্ণাঙ্গ কালামসমূহের আশ্রয় চাই তাঁর সৃষ্টির সকল অনিষ্ট থেকে।",
+    "source": "সহিহ মুসলিম ২৭০৮",
+    "verificationStatus": "verified_hadith"
+  },
+  "story": {
+    "titleBn": "ঘুমানোর আগে প্রশান্তির আশ্রয়",
+    "bodyBn": "সহিহ বুখারি ৫০১৭-এ বর্ণিত আছে, নবিজি (সা.) প্রতি রাতে ঘুমানোর আগে দুই হাত একত্র করে সূরা ইখলাস, ফালাক ও নাস পাঠ করতেন এবং হাতে ফুঁ দিয়ে পুরো শরীরে বুলিয়ে নিতেন।",
+    "source": "সহিহ বুখারি ৫০১৭",
+    "verificationStatus": "verified_hadith"
+  },
+  "quickRevision": [
+    {
+      "promptBn": "‘আল-ফালাক’ অর্থ কী?",
+      "answerBn": "প্রভাত বা ভোর।"
+    },
+    {
+      "promptBn": "‘হাসিদ’ শব্দের মূল অক্ষর কী?",
+      "answerBn": "ح س د (হিংসা করা)"
+    }
+  ]
+}
